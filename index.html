@@ -467,8 +467,8 @@ const SND=(()=>{
       mel :[0,0,72,0,71,72,0,0, 0,0,69,0,0,72,0,0, 0,74,0,72,0,69,0,0, 68,0,71,0,76,0,0,0]}};
   let current=null;
   function ensure(){if(ctx)return true;const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return false;
-    try{ctx=new AC();musicGain=ctx.createGain();musicGain.gain.value=0.15;musicGain.connect(ctx.destination);
-      sfxGain=ctx.createGain();sfxGain.gain.value=0.16;sfxGain.connect(ctx.destination);}catch(e){ctx=null;return false;}return true;}
+    try{ctx=new AC();musicGain=ctx.createGain();musicGain.gain.value=0.38;musicGain.connect(ctx.destination);
+      sfxGain=ctx.createGain();sfxGain.gain.value=0.4;sfxGain.connect(ctx.destination);}catch(e){ctx=null;return false;}return true;}
   function tone(f,t,dur,type,dest,vol){const o=ctx.createOscillator(),g=ctx.createGain();o.type=type;o.frequency.setValueAtTime(f,t);
     g.gain.setValueAtTime(0.0001,t);g.gain.exponentialRampToValueAtTime(vol,t+0.012);g.gain.exponentialRampToValueAtTime(0.0001,t+dur);
     o.connect(g);g.connect(dest);o.start(t);o.stop(t+dur+0.03);}
