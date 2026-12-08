@@ -1,0 +1,1070 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"></head><body>
+<title>目擊者：失竊案</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Noto+Sans+TC:wght@400;500;700;900&family=Special+Elite&display=swap">
+<style>
+/* Layout: a kid-friendly detective casebook. Bright sky ground with a dotted pattern, a chunky white
+   "case sheet" with a scene illustration on top, big tactile word cards; teacher drawer docks right. */
+:root{
+  --bg:#e7f3fd; --dot:#cfe3f7; --sheet:#ffffff; --ink:#1e2440; --muted:#5d6789; --line:#d6def0;
+  --accent:#2f62ff; --accent-soft:#e4ebff; --tape:#ffc83d; --tape-ink:#1e2440; --pop:#ff5d8f;
+  --ok:#119c5c; --ok-soft:#dcf6e9; --bad:#e2463a; --bad-soft:#ffe6e3;
+  --card:#ffffff; --card-line:#b7c5ec; --card-shadow:#9db0e6;
+  --npc-officer:#2f62ff; --npc-leo:#ff9f1c; --npc-mia:#13b5a6;
+  --sc-sky:#cfe8ff; --sc-wall:#f3e9d8; --sc-wall2:#e6d6bd; --sc-floor:#c99a6b; --sc-wood:#9a6b45; --sc-frame:#e2a72e;
+  --sc-dark:#2b3354; --sc-glass:#bfe6ff; --sc-paper:#fffdf6; --sc-red:#ef4d4d; --sc-green:#4cb782; --sc-blue:#3d6fe0; --sc-skin:#f6c9a0; --sc-gray:#8d95ab;
+  --f-display:"Noto Sans TC",system-ui,sans-serif;
+  --f-body:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+  --f-card:"Fredoka","Noto Sans TC",system-ui,sans-serif;
+  --f-stamp:"Special Elite","Courier New",monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121a33; --dot:#1b2547; --sheet:#1a2445; --ink:#eef2ff; --muted:#a3add0; --line:#2e3a66;
+  --accent:#7d9bff; --accent-soft:#26345f; --tape:#ffc83d; --tape-ink:#121a33; --pop:#ff7aa5;
+  --ok:#4ad295; --ok-soft:#173d2e; --bad:#ff7d72; --bad-soft:#47201f;
+  --card:#243060; --card-line:#3d4c85; --card-shadow:#0b1024;
+  --npc-officer:#5b7fff; --npc-leo:#f5a524; --npc-mia:#1fb9aa;
+  --sc-sky:#24305c; --sc-wall:#3a3550; --sc-wall2:#312c45; --sc-floor:#5b4636; --sc-wood:#6e4e34; --sc-frame:#d39a26;
+  --sc-dark:#0e1328; --sc-glass:#4d79a8; --sc-paper:#e9e4d6; --sc-red:#f06464; --sc-green:#44a876; --sc-blue:#5b84ee; --sc-skin:#e3b58c; --sc-gray:#6f7790; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#121a33; --dot:#1b2547; --sheet:#1a2445; --ink:#eef2ff; --muted:#a3add0; --line:#2e3a66;
+  --accent:#7d9bff; --accent-soft:#26345f; --tape:#ffc83d; --tape-ink:#121a33; --pop:#ff7aa5;
+  --ok:#4ad295; --ok-soft:#173d2e; --bad:#ff7d72; --bad-soft:#47201f;
+  --card:#243060; --card-line:#3d4c85; --card-shadow:#0b1024;
+  --npc-officer:#5b7fff; --npc-leo:#f5a524; --npc-mia:#1fb9aa;
+  --sc-sky:#24305c; --sc-wall:#3a3550; --sc-wall2:#312c45; --sc-floor:#5b4636; --sc-wood:#6e4e34; --sc-frame:#d39a26;
+  --sc-dark:#0e1328; --sc-glass:#4d79a8; --sc-paper:#e9e4d6; --sc-red:#f06464; --sc-green:#44a876; --sc-blue:#5b84ee; --sc-skin:#e3b58c; --sc-gray:#6f7790; color-scheme:dark}
+*{box-sizing:border-box}
+html,body{min-height:100%}
+body{background-color:var(--bg);background-image:radial-gradient(var(--dot) 1.6px,transparent 1.7px);background-size:22px 22px;color:var(--ink);font-family:var(--f-body);font-size:15.5px;line-height:1.65}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.tape{height:12px;background:repeating-linear-gradient(-45deg,var(--tape) 0 16px,var(--tape-ink) 16px 32px);margin-top:calc(-1 * env(safe-area-inset-top,0px));padding-top:env(safe-area-inset-top,0px);box-sizing:content-box}
+.shell{display:grid;grid-template-columns:minmax(0,1fr)}
+.shell.demo{grid-template-columns:minmax(0,1fr) 360px}
+.main{padding-block:18px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));min-width:0}
+.wrap{max-width:880px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
+header.top{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;justify-content:space-between}
+.stamp{font-family:var(--f-stamp);font-size:12px;letter-spacing:.08em;color:var(--muted)}
+.brand{display:flex;flex-direction:column}
+.brand h1{font-family:var(--f-display);font-weight:900;font-size:24px;margin:0;letter-spacing:.03em}
+.brand h1 .mag{display:inline-block;color:var(--pop)}
+.topr{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.who{font-size:13px;color:var(--muted);font-weight:700}
+.track{display:flex;gap:6px;flex-wrap:wrap}
+.track span{font-size:12.5px;padding:3px 11px;border-radius:99px;background:var(--sheet);border:2px solid var(--line);color:var(--muted);white-space:nowrap;font-weight:700}
+.track span.done{background:var(--ok-soft);color:var(--ok);border-color:transparent}
+.track span.done::before{content:"✓ "}
+.track span.now{background:var(--accent);color:#fff;border-color:var(--accent)}
+.evid{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--muted);font-weight:700;background:var(--sheet);border:2px solid var(--line);border-radius:99px;padding:3px 12px}
+.evid .bar{width:110px;height:10px;border-radius:99px;background:var(--line);overflow:hidden}
+.evid .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--tape),var(--pop));transition:width .5s cubic-bezier(.3,1.6,.5,1)}
+.evid.flash{animation:pop .5s}
+@keyframes pop{40%{transform:scale(1.12)}}
+.sheet{background:var(--sheet);border:2px solid var(--line);border-radius:20px;padding:22px clamp(16px,3vw,30px);display:flex;flex-direction:column;gap:16px;position:relative;box-shadow:0 6px 0 var(--line)}
+.sheet > .btn{align-self:flex-start}
+.sheet .corner{position:absolute;top:14px;right:18px;font-family:var(--f-stamp);font-size:12px;color:var(--muted);letter-spacing:.06em}
+.scene{width:100%;border-radius:14px;overflow:hidden;border:2px solid var(--line);line-height:0;background:var(--sc-sky)}
+.scene svg{width:100%;height:auto;display:block;max-height:220px}
+.scene.sm svg{max-height:120px}
+.scene.hero svg{max-height:400px}
+.lvl-h{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.lvl-h h2{margin:0;font-family:var(--f-display);font-weight:900;font-size:21px;text-wrap:balance}
+.lvl-h .sub{font-size:13px;color:var(--muted);font-weight:700}
+.tag{display:inline-block;font-size:12.5px;padding:2px 10px;border-radius:99px;background:var(--accent-soft);color:var(--accent);font-weight:700}
+.tag.prac{background:var(--tape);color:var(--tape-ink)}
+.npc{display:flex;gap:12px;align-items:flex-start}
+.av{flex:0 0 auto;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;font-size:26px;line-height:1;border:3px solid var(--sheet);box-shadow:0 0 0 2px var(--line)}
+.av.officer{background:var(--npc-officer)} .av.leo{background:var(--npc-leo)} .av.mia{background:var(--npc-mia)}
+.bubble{min-width:0;flex:1;background:var(--bg);border-radius:4px 16px 16px 16px;padding:8px 14px}
+.bubble .nm{font-size:12px;color:var(--muted);font-weight:700}
+.bubble .say{font-size:16px}
+.bubble .en{font-family:var(--f-card);font-size:22px;font-weight:600;letter-spacing:.01em}
+.note{display:inline-flex;gap:6px;align-items:center;font-size:13.5px;background:var(--tape);color:var(--tape-ink);border-radius:8px;padding:2px 10px;margin-top:6px;font-weight:700;transform:rotate(-1deg)}
+.strip-wrap{display:flex;flex-direction:column;gap:6px}
+.strip-lab{font-family:var(--f-stamp);font-size:12px;color:var(--muted);letter-spacing:.08em}
+.strip{min-height:70px;display:flex;flex-wrap:wrap;gap:8px;align-items:flex-end;padding:10px 10px 12px;border:2.5px dashed var(--card-line);border-radius:14px;background:var(--bg)}
+.strip.over{background:var(--accent-soft);border-color:var(--accent)}
+.strip.yay{animation:yay .6s;border-color:var(--ok);border-style:solid;background:var(--ok-soft)}
+.strip.shake{animation:shake .45s}
+@keyframes yay{30%{transform:scale(1.03)}60%{transform:scale(.99)}}
+@keyframes shake{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
+.slot{display:flex;flex-direction:column;align-items:center;gap:2px}
+.slot .lab{font-size:11.5px;color:var(--accent);font-weight:700}
+.ph{min-width:66px;height:46px;border:2px dashed var(--card-line);border-radius:12px}
+.pool{display:flex;flex-wrap:wrap;gap:10px;min-height:50px}
+.card{font-family:var(--f-card);font-size:19px;font-weight:600;background:var(--card);border:2px solid var(--card-line);border-radius:12px;padding:7px 15px;cursor:pointer;box-shadow:0 4px 0 var(--card-shadow);transition:transform .1s;user-select:none;touch-action:manipulation}
+.card:hover{transform:translateY(-2px) rotate(-1deg)}
+.card:active{transform:translateY(3px);box-shadow:0 1px 0 var(--card-shadow)}
+.card.used{visibility:hidden}
+.card.locked{background:var(--accent-soft);border-color:var(--accent);cursor:default}
+.card.wrong{border-color:var(--bad);background:var(--bad-soft)}
+.card.glow{border-color:var(--tape);box-shadow:0 0 0 4px var(--tape)}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.conf{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted);flex-wrap:wrap}
+.btn{border:2px solid var(--line);background:var(--sheet);border-radius:12px;padding:8px 18px;cursor:pointer;font-weight:700;font-size:14.5px;box-shadow:0 3px 0 var(--line);transition:transform .08s}
+.btn:hover{border-color:var(--accent)}
+.btn:active{transform:translateY(2px);box-shadow:0 1px 0 var(--line)}
+.btn.pri{background:var(--accent);color:#fff;border-color:var(--accent);box-shadow:0 3px 0 color-mix(in srgb,var(--accent) 60%,var(--ink))}
+.btn.big{font-size:17px;padding:11px 26px}
+.btn:disabled{opacity:.45;cursor:not-allowed;transform:none}
+.btn.sm{padding:5px 12px;font-size:13px;font-weight:700;box-shadow:0 2px 0 var(--line)}
+.tools{display:flex;flex-wrap:wrap;gap:8px;padding-top:14px;border-top:2px dotted var(--line)}
+.tools .btn.flash{animation:flash 1s 3;border-color:var(--tape)}
+@keyframes flash{50%{background:var(--tape);color:var(--tape-ink)}}
+.fb{border-radius:12px;padding:10px 14px;font-size:15px;display:flex;gap:10px;align-items:flex-start;animation:slide .3s}
+@keyframes slide{from{transform:translateY(-6px);opacity:.3}}
+.fb.ok{background:var(--ok-soft);color:var(--ok)}
+.fb.bad{background:var(--bad-soft);color:var(--bad)}
+.fb.info{background:var(--accent-soft);color:var(--accent)}
+.fb b{font-weight:900}
+.tip{font-size:13px;color:var(--muted)}
+.tip b{color:var(--ink)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.lead{font-size:16.5px;max-width:62ch;margin:0}
+.field{display:flex;flex-direction:column;gap:6px}
+.field label{font-size:14px;font-weight:700}
+input[type=text],textarea{font:inherit;color:var(--ink);background:var(--sheet);border:2px solid var(--card-line);border-radius:12px;padding:9px 14px;width:min(340px,100%)}
+textarea{width:100%;min-height:64px;resize:vertical}
+.opts{display:flex;flex-direction:column;gap:6px}
+.opt{display:flex;gap:10px;align-items:flex-start;border:2px solid var(--line);border-radius:12px;padding:8px 12px;cursor:pointer;background:var(--sheet);text-align:left}
+.opt.on{border-color:var(--accent);background:var(--accent-soft)}
+.opt small{display:block;color:var(--muted);font-size:12.5px}
+.tl{display:flex;flex-direction:column;gap:6px}
+.tl .ev{display:flex;gap:10px;align-items:center;border:2px solid var(--line);border-radius:12px;padding:8px 12px;background:var(--sheet);cursor:pointer;text-align:left;width:100%;box-shadow:0 2px 0 var(--line)}
+.tl .ev .tm{font-family:var(--f-card);font-weight:600;font-size:14px;color:var(--accent);min-width:3em}
+table.mini{border-collapse:collapse;font-size:13.5px;width:100%}
+table.mini th,table.mini td{border-bottom:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
+table.mini th{color:var(--muted);font-weight:700;font-size:12px}
+table.mini td.en{font-family:var(--f-card)}
+table.mini tr.hl td{background:var(--tape);color:var(--tape-ink)}
+.tblw{overflow-x:auto;max-height:52vh}
+.badge{display:inline-grid;place-items:center;width:96px;height:96px;border-radius:50%;font-weight:900;font-size:15px;border:5px dashed currentColor;font-family:var(--f-display);animation:stampin .5s cubic-bezier(.3,1.6,.5,1);transform:rotate(-8deg);background:var(--sheet)}
+@keyframes stampin{from{transform:scale(2.2) rotate(-20deg);opacity:0}}
+.badge.gold{color:#d49a00} .badge.silver{color:#8a94a6} .badge.bronze{color:#bf6d3a} .badge.none{color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;width:100%}
+.stat{border:2px solid var(--line);border-radius:14px;padding:10px 12px;background:var(--sheet)}
+.stat .k{font-size:12.5px;color:var(--muted);font-weight:700}
+.stat .v{font-size:24px;font-weight:900;font-variant-numeric:tabular-nums;font-family:var(--f-card)}
+.chip{display:inline-flex;gap:6px;align-items:center;border:2px solid var(--line);border-radius:99px;padding:3px 12px;cursor:pointer;background:var(--sheet);font-size:14px;font-weight:500}
+.chip.on{border-color:var(--accent);background:var(--accent-soft);color:var(--accent);font-weight:700}
+.clues{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px}
+.clue{border:2px solid var(--card-line);border-radius:12px;padding:12px 14px;background:var(--card);cursor:pointer;text-align:left;box-shadow:0 3px 0 var(--card-shadow);font-weight:500}
+.clue:nth-child(odd){transform:rotate(-.6deg)} .clue:nth-child(even){transform:rotate(.6deg)}
+.clue.on{border-color:var(--accent);background:var(--accent-soft)}
+.ov{position:fixed;inset:0;background:color-mix(in srgb,var(--ink) 45%,transparent);display:grid;place-items:center;z-index:50;padding:max(16px,env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) max(16px,env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+.mdl{background:var(--sheet);border:2px solid var(--line);border-radius:20px;max-width:520px;width:100%;max-height:88vh;overflow:auto;padding:20px;display:flex;flex-direction:column;gap:12px;animation:mdl .25s cubic-bezier(.3,1.5,.5,1)}
+@keyframes mdl{from{transform:scale(.92);opacity:.4}}
+.mdl.wide{max-width:680px}
+.mdl h3{margin:0;font-size:18px;font-family:var(--f-display);font-weight:900}
+.mbody{display:flex;flex-direction:column;gap:10px}
+.mact{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
+.lesson{border-left:5px solid var(--tape);background:var(--bg);border-radius:0 12px 12px 0;padding:8px 14px;display:flex;flex-direction:column;gap:4px}
+.lesson .en{font-family:var(--f-card)}
+.pchart{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center;font-family:var(--f-card);font-size:15px}
+.pchart .box{border:2px solid var(--line);border-radius:12px;padding:10px}
+.pchart .arrow{font-size:24px;color:var(--pop)}
+.hi{color:var(--accent);font-weight:700}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(18px + env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--sheet);padding:10px 18px;border-radius:99px;font-size:14.5px;font-weight:700;z-index:60;max-width:min(560px,calc(100% - 32px));animation:slide .25s}
+.plus{position:fixed;z-index:61;font-family:var(--f-card);font-weight:700;font-size:22px;color:var(--pop);pointer-events:none;animation:up 1.1s forwards}
+@keyframes up{to{transform:translateY(-46px);opacity:0}}
+/* teacher drawer */
+.demo-p{display:none;border-left:2px solid var(--line);background:var(--sheet);padding:16px;padding-right:max(16px,env(safe-area-inset-right,0px));min-width:0;position:sticky;top:0;height:100vh;overflow:auto;flex-direction:column;gap:14px;font-size:13px}
+.shell.demo .demo-p{display:flex}
+.demo-p h4{margin:0;font-size:12px;letter-spacing:.08em;color:var(--muted);font-family:var(--f-stamp);font-weight:400}
+.demo-p section{display:flex;flex-direction:column;gap:6px}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:2px 10px}
+.kv dt{color:var(--muted)} .kv dd{margin:0;font-weight:700;min-width:0;overflow-wrap:anywhere}
+.log{font-family:ui-monospace,Menlo,monospace;font-size:11.5px;display:flex;flex-direction:column;gap:3px}
+.log div{border-bottom:1px dotted var(--line);padding-bottom:3px;overflow-wrap:anywhere}
+.log .ev{color:var(--accent);font-weight:700}
+.log .sc{color:var(--npc-leo)}
+.st{display:inline-block;min-width:3.5em;text-align:center;border-radius:6px;padding:0 6px;background:var(--bg)}
+.st.s4{background:var(--ok-soft);color:var(--ok)}
+@media (max-width:1100px){.shell.demo{grid-template-columns:minmax(0,1fr)}.demo-p{position:fixed;right:0;top:0;bottom:0;width:min(360px,92vw);z-index:40;box-shadow:-8px 0 24px rgb(0 0 0 / .25)}}
+@media (max-width:520px){.bubble .en{font-size:19px}.card{font-size:17px;padding:6px 12px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+
+<div class="tape" aria-hidden="true"></div>
+<div class="shell" id="shell">
+  <div class="main">
+    <div class="wrap">
+      <header class="top">
+        <div class="brand"><span class="stamp">CASE No. 0524 · MUSÉE DU LOUVRE · ROOM 5</span><h1><span class="mag" aria-hidden="true">🔍</span> 目擊者：失竊案</h1></div>
+        <div class="topr">
+          <span class="who" id="who"></span>
+          <div class="evid" id="evid" title="收集到的線索"><span>線索</span><span class="bar"><i id="evbar" style="width:0%"></i></span><span id="evtxt">0 / 12</span></div>
+          <button class="btn sm" id="sndBtn" type="button" aria-pressed="true">音樂</button>
+          <button class="btn sm" id="demoBtn" type="button">展示模式</button>
+        </div>
+      </header>
+      <nav class="track" id="track" aria-label="遊戲進度"></nav>
+      <main class="sheet" id="app"></main>
+    </div>
+  </div>
+  <aside class="demo-p" id="demo" aria-label="展示模式"></aside>
+</div>
+
+<script>
+/* ============ DATA (from 案情與題庫) ============ */
+const BE = new Set(['am','is','are','was','were','be']);
+const SUBJ_ROLE = (c,i,q)=> i===0 ? '主詞' : BE.has(c) ? 'be 動詞' : c===q.verb ? '動詞' : '補充';
+const D = {
+ pre:[
+  {id:'P1',tense:'present',meaning:'這位警衛在博物館工作。',ans:[['The guard','works','at the museum']],verb:'works',dis:[['work','E4'],['worked','E1'],['are','E4'],['workes','E4']]},
+  {id:'P2',tense:'past',meaning:'我今天早上拍了一張照片。',ans:[['I','took','a photo','this morning'],['this morning','I','took','a photo']],verb:'took',dis:[['take','E1'],['taked','E2'],['taken','E2'],['was','E3']]},
+  {id:'P3',tense:'passive',meaning:'窗戶被打破了。',ans:[['The window','was','broken']],verb:'broken',dis:[['broke','E3'],['is','E1'],['breaked','E2'],['were','E4']]},
+ ],
+ L1:[
+  {id:'1-1',tense:'present',ask:'Who are you?',note:'你的身分：從台灣來的學生',ans:[['I','am','a student','from Taiwan']],verb:'am',dis:[['is','E4'],['was','E1'],['are','E4'],['be','E4']],hard:[['from Japan','E5'],['a guard','E5']]},
+  {id:'1-2',tense:'present',ask:'What does the man look like?',note:'竊賊特徵：戴眼鏡',ans:[['He','wears','glasses']],verb:'wears',dis:[['wear','E4'],['wore','E1'],['wearing','E4'],['weared','E2']],hard:[['She','E5'],['a red hat','E5']]},
+  {id:'1-3',tense:'present',ask:'What about his hair?',note:'竊賊特徵：短黑髮',ans:[['He','has','short black hair']],verb:'has',dis:[['have','E4'],['had','E1'],['is','E4'],['haves','E4']],hard:[['long blond hair','E5']]},
+ ],
+ L1b:[
+  {id:'1-4',tense:'present',ask:'Why are you here?',note:'你的身分：目擊證人',ans:[['I','am','a witness']],verb:'am',dis:[['is','E4'],['was','E1'],['are','E4'],['be','E4']],hard:[['a thief','E5']]},
+  {id:'1-5',tense:'present',ask:'What does he carry?',note:'竊賊特徵：提著一個大袋子',ans:[['He','carries','a big bag']],verb:'carries',dis:[['carry','E4'],['carried','E1'],['carrys','E4'],['is','E4']],hard:[['a small box','E5']]},
+  {id:'1-6',tense:'present',ask:'Is the man tall or short?',note:'竊賊特徵：非常高',ans:[['The thief','is','very tall']],verb:'is',dis:[['are','E4'],['was','E1'],['am','E4'],['be','E4']],hard:[['very short','E5']]},
+ ],
+ L2:[
+  {id:'2-1',tense:'past',ask:'What did you see at 2:20?',note:'看時間軸：2:20',ans:[['A tall man','stood','near the painting','at 2:20'],['at 2:20','a tall man','stood','near the painting']],verb:'stood',dis:[['stands','E1'],['standed','E2'],['stand','E1'],['stoods','E2']],hard:[['at 5:00','E5'],['near the gift shop','E5']]},
+  {id:'2-2',tense:'past',ask:'What happened at 2:30?',note:'看時間軸：2:30',ans:[['The lights','went out','at 2:30'],['at 2:30','the lights','went out']],verb:'went out',dis:[['go out','E1'],['goed out','E2'],['goes out','E1'],['gone out','E2']],hard:[['at 3:30','E5']]},
+  {id:'2-3',tense:'past',ask:'What did he do next?',note:'看時間軸：2:31',ans:[['He','put','the painting','into a big bag']],verb:'put',dis:[['puts','E1'],['putted','E2'],['was','E3'],['is','E1']],hard:[['into a small box','E5']]},
+ ],
+ L2b:[
+  {id:'2-4',tense:'past',ask:'Where did he go?',note:'看時間軸：2:33',ans:[['He','ran','to the back door']],verb:'ran',dis:[['runs','E1'],['runned','E2'],['run','E1'],['was','E3']],hard:[['to the front door','E5']]},
+  {id:'2-5',tense:'past',ask:'What did he do to the painting?',note:'竊賊把畫從牆上拿下來',ans:[['He','took','the painting','off the wall']],verb:'took',dis:[['takes','E1'],['taked','E2'],['taken','E2'],['was','E3']],hard:[['a photo','E5']]},
+  {id:'2-6',tense:'past',ask:'What did the guard do?',note:'看時間軸：2:35',ans:[['The guard','called','the police','at 2:35'],['at 2:35','the guard','called','the police']],verb:'called',dis:[['calls','E1'],['call','E1'],['is','E1'],['was','E3']],hard:[['at 1:00','E5']]},
+ ],
+ L3:[
+  {id:'3-1',tense:'passive',ask:'What happened to the glass?',note:'現場：展示玻璃破了',ans:[['The glass','was','broken']],verb:'broken',opt:['by someone'],dis:[['broke','E3'],['is','E1'],['breaked','E2'],['were','E4']],hard:[['by the guard','E5']]},
+  {id:'3-2',tense:'passive',ask:'Was the back door closed?',note:'現場：後門開著沒關',ans:[['The back door','was','left','open']],verb:'left',opt:['by someone'],dis:[['leaved','E2'],['is','E1'],['leave','E2'],['were','E4']],hard:[['The front door','E5']]},
+  {id:'3-3',tense:'passive',ask:'Who turned off the lights?',note:'現場：燈是竊賊關掉的',ans:[['The lights','were','turned off','by the thief']],verb:'turned off',req:['by the thief'],dis:[['was','E4'],['turn off','E2'],['are','E1'],['turns off','E2']],hard:[['by the guard','E5']]},
+ ],
+ L3b:[
+  {id:'3-4',tense:'passive',ask:'What happened to the painting?',note:'現場：畫不見了',ans:[['The painting','was','stolen']],verb:'stolen',opt:['by someone'],dis:[['stole','E3'],['is','E1'],['stealed','E2'],['were','E4']],hard:[['by me','E5']]},
+  {id:'3-5',tense:'passive',ask:'What was found near the door?',note:'現場：後門附近有一頂灰色帽子',ans:[['A gray hat','was','found','near the door']],verb:'found',dis:[['finded','E2'],['is','E1'],['find','E2'],['were','E4']],hard:[['A red hat','E5']]},
+  {id:'3-6',tense:'passive',ask:'Who covered the camera?',note:'現場：監視器被竊賊用布蓋住',ans:[['The camera','was','covered','by the thief']],verb:'covered',req:['by the thief'],dis:[['is','E1'],['cover','E2'],['were','E4'],['covers','E2']],hard:[['by Mia','E5']]},
+ ],
+ boss:[
+  {id:'B-1',tense:'present',w:'Who：竊賊是誰？',ans:[['The thief','is','a tall man','in a black coat']],verb:'is',dis:[['are','E4'],['was','E1'],['be','E4'],['am','E4']],hard:[['in a red dress','E5']]},
+  {id:'B-2',tense:'past',w:'What、When、Where：發生了什麼事？',ans:[['He','stole','the painting','in Room 5','at 2:30'],['He','stole','the painting','at 2:30','in Room 5'],['at 2:30','he','stole','the painting','in Room 5']],verb:'stole',dis:[['steals','E1'],['stealed','E2'],['steal','E1'],['was','E3']],hard:[['at 4:00','E5'],['in the gift shop','E5']]},
+  {id:'B-3',tense:'passive',w:'How：他是怎麼做到的？',ans:[['The painting','was','taken','during the blackout']],verb:'taken',dis:[['took','E3'],['is','E1'],['taked','E2'],['were','E4']],hard:[['during the party','E5']]},
+ ],
+ post:[
+  {id:'Q1',tense:'present',meaning:'這位女士有一個紅色包包。',ans:[['The woman','has','a red bag']],verb:'has',dis:[['have','E4'],['had','E1'],['is','E4'],['haves','E4']]},
+  {id:'Q2',tense:'past',meaning:'她跑出了房間。',ans:[['She','ran','out of the room']],verb:'ran',dis:[['run','E1'],['runned','E2'],['runs','E1'],['ranned','E2']]},
+  {id:'Q3',tense:'passive',meaning:'盒子被一名警衛找到了。',ans:[['The box','was','found','by a guard']],verb:'found',dis:[['find','E2'],['finded','E2'],['is','E1'],['were','E4']]},
+ ],
+ transfer:[
+  {id:'T-1',tense:'present',ask:'What does your bike look like?',note:'腳踏車特徵：黑色籃子',ans:[['My bike','has','a black basket']],verb:'has',dis:[['have','E4'],['had','E1'],['is','E4'],['haves','E4']]},
+  {id:'T-2',tense:'past',ask:'What happened?',note:'今天中午，一個男孩把腳踏車騎走',ans:[['A boy','rode','my bike','away','at noon'],['at noon','a boy','rode','my bike','away']],verb:'rode',dis:[['ride','E1'],['rided','E2'],['ridden','E2'],['was','E3']]},
+  {id:'T-3',tense:'passive',ask:'What happened to your bike?',note:'腳踏車原本停在學校停車場',ans:[['My bike','was','taken','from the parking lot']],verb:'taken',dis:[['took','E3'],['is','E1'],['taked','E2'],['were','E4']]},
+ ],
+};
+const TIMELINE = [
+  ['2:00','玩家抵達博物館','I arrived at the museum.'],
+  ['2:20','高個子男子站在畫作旁邊','A tall man stood near the painting.'],
+  ['2:30','燈突然熄滅','The lights went out.'],
+  ['2:31','男子把畫放進大袋子','He put the painting into a big bag.'],
+  ['2:33','男子跑向後門','He ran to the back door.'],
+  ['2:35','燈恢復，警衛報警','The guard called the police.'],
+];
+const CLUES = [
+  {t:'一名穿黑色大衣的高個子男子',w:'Who'},{t:'〈藍色花園〉被偷走了',w:'What'},{t:'今天下午 2:30',w:'When'},
+  {t:'羅浮宮第 5 展間',w:'Where'},{t:'趁停電時下手',w:'How'},{t:'一個女孩在買冰淇淋',w:null},
+  {t:'今天天氣晴朗',w:null},{t:'禮品店在賣明信片',w:null},
+];
+const VERBS = [
+  ['be','was / were','been','是；在'],['have','had','had','有'],['wear','wore','worn','穿；戴（眼鏡、帽子）'],['carry','carried','carried','提著；攜帶'],
+  ['work','worked','worked','工作'],['stand','stood','stood','站'],['go (out)','went (out)','gone (out)','（燈）熄滅'],['put','put','put','放'],
+  ['run','ran','run','跑'],['take','took','taken','拿；帶走'],['call','called','called','打電話給；呼叫'],['steal','stole','stolen','偷'],
+  ['break','broke','broken','打破'],['leave','left','left','留下；讓（門）保持某狀態'],['turn (off)','turned (off)','turned (off)','關掉（燈、電器）'],['find','found','found','找到；發現'],
+  ['cover','covered','covered','蓋住；遮住'],['ride','rode','ridden','騎'],
+];
+const VERB_KEY = {works:'work',took:'take',broken:'break',am:'be',wears:'wear',has:'have',carries:'carry',is:'be',stood:'stand','went out':'go (out)',put:'put',ran:'run',called:'call',left:'leave','turned off':'turn (off)',stolen:'steal',found:'find',covered:'cover',taken:'take',stole:'steal',rode:'ride'};
+const ERR = {
+  E1:'時間不對喔！這件事是「現在」的樣子，還是「已經發生」了？',
+  E2:'動詞變身變錯了！這是不規則動詞，不能直接加 -ed。',
+  E3:'等等！主詞是「做事的人」，還是「被處理的東西」？',
+  E4:'主詞和動詞沒配好對：I am、He is，He 後面的動詞要加 s。',
+  E5:'這張卡和案情對不上，或少了警察想知道的資訊。',
+  E6:'卡片都選對了！只是順序怪怪的，或還少放一張。',
+};
+const ERR_SHORT = {E1:'時態',E2:'動詞變化',E3:'主動／被動',E4:'be 動詞／加 s',E5:'內容不符',E6:'順序／缺卡'};
+const STRATS = [
+  {id:'S1',t:'先找時間詞',d:'看到 now 用現在式，看到 yesterday、at 2:30 用過去式。'},
+  {id:'S2',t:'先問：主詞是做動作的人嗎？',d:'是人在做事就用主動；是東西被處置就用 was／were ＋過去分詞。'},
+  {id:'S3',t:'先找主詞，再配動詞',d:'I am、He is、They are；He／She 後面的動詞加 s。'},
+];
+const CHECK = [
+  '時間：這是現在的狀況，還是已經發生的事？',
+  '主詞：主詞是做動作的人，還是被處置的東西？',
+  '動詞形：不規則動詞、過去分詞選對了嗎？',
+  '一致：主詞和 be 動詞、動詞加 s 配得上嗎？',
+];
+const LESSON = {
+  E1:{t:'看時間決定時態',l:['now、every day 等描述現在 → 現在式：He <b>wears</b> glasses.','yesterday、at 2:30、this morning → 過去式：He <b>stole</b> the painting.','案發在今天下午，已經發生了，所以要用過去式。'],q:'The thief ____ the painting at 2:30.',o:['stole','steals'],a:'stole'},
+  E2:{t:'不規則動詞不加 -ed',l:['steal → stole → stolen','take → took → taken','break → broke → broken','記不住時，打開「動詞圖鑑」查。'],q:'break 的過去分詞是？',o:['broken','breaked'],a:'broken'},
+  E3:{t:'做事的人，還是被處置的東西？',l:['主詞是做事的人 → 主動：<b>He stole</b> the painting.','主詞是被處置的東西 → 被動：The painting <b>was stolen</b>.','被動一定要有 was／were ＋過去分詞。'],q:'The painting ____ .',o:['was stolen','stole'],a:'was stolen'},
+  E4:{t:'主詞和動詞要配對',l:['I <b>am</b>／He、She、It <b>is</b>／You、We、They <b>are</b>','He、She 後面的一般動詞要加 s：He <b>wears</b>、He <b>has</b>。'],q:'He ____ glasses.',o:['wears','wear'],a:'wears'},
+};
+const HINT1 = {present:'小提示：警察問的是「現在」的樣子喔！',past:'小提示：這是今天下午「已經發生」的事！',passive:'小提示：主詞是一樣東西，它「被」怎麼了？'};
+const HINT2 = {present:'現在式：I am／He is／You are；He、She 後面的動詞要加 s。',past:'過去式：規則動詞加 -ed；不規則動詞要用特殊形態，例如 stand → stood、go → went。',passive:'被動語態：主詞 ＋ was／were ＋ 過去分詞，例如 The glass was broken。'};
+const META = {
+  L1:{title:'第一關 · 警局報案台',sub:'現在式',tool:'be',check:'forced',items:[0,1,2,3],intro:'下午 4 點，你衝進警局。Officer Martin 笑著說：「別緊張，慢慢來！先告訴我你是誰，還有那個人長什麼樣子？」'},
+  L2:{title:'第二關 · 記憶門',sub:'過去式',tool:'timeline',check:'optional',items:[0,1,2],intro:'Officer Martin：「我們來把記憶拼回來！先把看到的事情照順序排好，再一件一件告訴我。」'},
+  L3:{title:'第三關 · 重回博物館',sub:'被動語態',tool:'passive',check:'optional',items:[0,1,2],intro:'你和 Officer Martin 回到案發現場。玻璃破了、門開著、地上還有一頂帽子……東西都「被」動過了！說說看它們被怎麼了。'},
+  boss:{title:'Boss · 完整報案',sub:'整合三種時態',tool:null,check:'none',items:[0,1,2,3],intro:'最後關卡！寫出正式證詞，幫警察抓到小偷。這次沒有人提醒你該用哪一種時態，相信你的偵探腦！'},
+};
+const STAGES = [['pre','前測'],['L1','第一關'],['L2','第二關'],['L3','第三關'],['boss','Boss'],['post','後測'],['transfer','遷移任務']];
+const RULES = ['R1','R2','R3','R4','R5','R6','R7'];
+const RNAME = {R1:'認知',R2:'程序',R3:'策略',R4:'後設認知',R5:'情意／動機',R6:'同儕／社會',R7:'工具／表徵'};
+const DIFF = ['簡單','標準','困難'];
+
+
+/* ============ SCENE ILLUSTRATIONS (inline SVG, theme tokens) ============ */
+const F=n=>`style="fill:var(--sc-${n})"`, FV=n=>`style="fill:var(--${n})"`, SK=(n,w)=>`style="fill:none;stroke:var(--sc-${n});stroke-width:${w};stroke-linecap:round;stroke-linejoin:round"`;
+const TXT=(x,y,t,size,col,anchor='middle',w=600)=>`<text x="${x}" y="${y}" text-anchor="${anchor}" style="fill:var(--${col});font-family:Fredoka,Noto Sans TC,sans-serif;font-weight:${w};font-size:${size}px">${t}</text>`;
+const bike=(x,y,dashed)=>dashed?`<g opacity=".55"><circle cx="${x}" cy="${y}" r="20" style="fill:none;stroke:var(--sc-gray);stroke-width:3;stroke-dasharray:5 5"/><circle cx="${x+58}" cy="${y}" r="20" style="fill:none;stroke:var(--sc-gray);stroke-width:3;stroke-dasharray:5 5"/>${TXT(x+29,y-22,'?',30,'pop')}</g>`:
+  `<g><circle cx="${x}" cy="${y}" r="20" ${SK('dark',4)}/><circle cx="${x+58}" cy="${y}" r="20" ${SK('dark',4)}/><path d="M${x} ${y} L${x+22} ${y-30} L${x+48} ${y-30} L${x+58} ${y} M${x+22} ${y-30} L${x+30} ${y} L${x+48} ${y-30} M${x+48} ${y-30} L${x+52} ${y-40}" ${SK('blue',5)}/><rect x="${x+14}" y="${y-38}" width="18" height="6" rx="3" ${F('dark')}/></g>`;
+const SCENES={
+home:`<svg viewBox="0 40 1600 880" role="img" aria-label="羅浮宮第 5 展間：牆上的名畫不見了，警察和偵探搭檔在封鎖線旁等你作證">
+<rect x="-800" y="-200" width="3200" height="1400" ${F('wall')}/>
+<rect x="-800" y="690" width="3200" height="600" ${F('floor')}/><rect x="-800" y="672" width="3200" height="22" ${F('wall2')}/>
+<g ${SK('wood',2)} opacity=".35"><line x1="-800" y1="760" x2="2400" y2="760"/><line x1="-800" y1="850" x2="2400" y2="850"/></g>
+<polygon points="800,40 560,670 1040,670" ${F('paper')} opacity=".22"/>
+<rect x="176" y="250" width="190" height="150" rx="6" ${F('frame')}/><rect x="194" y="268" width="154" height="114" ${F('blue')}/><circle cx="232" cy="304" r="16" ${F('paper')}/><path d="M194 382 L250 330 L290 360 L320 335 L348 360 L348 382 Z" ${F('dark')} opacity=".45"/>
+<rect x="1236" y="250" width="190" height="150" rx="6" ${F('frame')}/><rect x="1254" y="268" width="154" height="114" ${F('green')}/><circle cx="1330" cy="320" r="30" ${F('red')}/><rect x="1326" y="340" width="8" height="42" ${F('dark')} opacity=".5"/>
+<rect x="610" y="150" width="380" height="300" rx="10" ${F('frame')}/><rect x="640" y="180" width="320" height="240" ${F('wall2')}/>
+<rect x="640" y="180" width="320" height="240" style="fill:none;stroke:var(--sc-gray);stroke-width:3;stroke-dasharray:12 10" opacity=".6"/>
+${TXT(800,345,'?',150,'sc-gray','middle',700)}
+<rect x="740" y="470" width="120" height="34" rx="6" ${F('dark')}/>${TXT(800,494,'ROOM 5',18,'sc-paper','middle',700)}
+<circle cx="1130" cy="150" r="44" ${F('paper')}/><circle cx="1130" cy="150" r="44" ${SK('blue',5)}/><path d="M1130 150 L1130 120 M1130 150 L1148 162" ${SK('dark',5)}/>
+<rect x="1088" y="200" width="84" height="30" rx="15" ${FV('pop')}/>${TXT(1130,221,'2:30 PM',18,'sc-paper','middle',700)}
+<rect x="1080" y="560" width="150" height="130" ${F('wood')}/><rect x="1086" y="440" width="138" height="122" rx="4" ${F('glass')} opacity=".85"/>
+<path d="M1110 455 L1150 505 L1130 545 M1150 505 L1200 478 M1150 505 L1185 556" ${SK('dark',3)}/>
+<g ${F('glass')}><polygon points="1060,705 1080,694 1076,716"/><polygon points="1250,712 1272,702 1266,724"/><polygon points="1160,728 1172,716 1180,734"/></g>
+<ellipse cx="1330" cy="735" rx="52" ry="12" ${F('gray')}/><path d="M1292 735 Q1292 690 1330 690 Q1368 690 1368 735 Z" ${F('gray')}/>
+<polygon points="1520,700 1546,745 1494,745" ${FV('tape')}/>${TXT(1520,740,'1',20,'tape-ink','middle',700)}
+<polygon points="1015,712 1041,757 989,757" ${FV('tape')}/>${TXT(1015,752,'2',20,'tape-ink','middle',700)}
+<g transform="rotate(-5 800 640)"><rect x="-800" y="616" width="3200" height="46" ${FV('tape')}/>
+${[300,1000,1700,-400].map(x=>TXT(x,648,'POLICE LINE · DO NOT CROSS',24,'tape-ink','middle',700)).join('')}</g>
+<g transform="translate(150 470)">
+ <ellipse cx="90" cy="330" rx="90" ry="14" ${F('dark')} opacity=".18"/>
+ <rect x="30" y="140" width="120" height="190" rx="50" ${FV('npc-officer')}/><rect x="80" y="150" width="20" height="80" ${F('paper')}/><polygon points="90,160 82,175 90,215 98,175" ${F('dark')}/><circle cx="120" cy="190" r="9" ${FV('tape')}/>
+ <rect x="52" y="112" width="76" height="34" rx="14" ${F('skin')}/><circle cx="90" cy="92" r="54" ${F('skin')}/>
+ <path d="M34 72 Q90 10 146 72 L150 84 L30 84 Z" ${F('dark')}/><rect x="28" y="78" width="124" height="12" rx="6" ${F('dark')}/><circle cx="90" cy="54" r="10" ${FV('tape')}/>
+ <circle cx="72" cy="100" r="5.5" ${F('dark')}/><circle cx="108" cy="100" r="5.5" ${F('dark')}/><path d="M74 122 Q90 134 106 122" ${SK('dark',4)}/>
+ <circle cx="60" cy="116" r="7" ${FV('pop')} opacity=".35"/><circle cx="120" cy="116" r="7" ${FV('pop')} opacity=".35"/>
+ <g transform="rotate(10 160 240)"><rect x="128" y="200" width="70" height="86" rx="6" ${F('paper')}/><g ${SK('gray',3)}><line x1="140" y1="224" x2="186" y2="224"/><line x1="140" y1="240" x2="186" y2="240"/><line x1="140" y1="256" x2="176" y2="256"/></g></g>
+</g>
+<rect x="300" y="438" width="250" height="70" rx="35" ${F('paper')}/><polygon points="318,494 296,530 352,500" ${F('paper')}/>${TXT(425,483,'What happened?',30,'sc-dark')}
+<g transform="translate(1290 480)">
+ <ellipse cx="80" cy="320" rx="84" ry="14" ${F('dark')} opacity=".18"/>
+ <rect x="24" y="140" width="112" height="180" rx="46" ${FV('npc-leo')}/><rect x="46" y="112" width="68" height="34" rx="14" ${F('skin')}/><circle cx="80" cy="92" r="52" ${F('skin')}/>
+ <path d="M18 70 L142 70 L128 46 Q80 18 32 46 Z" ${F('wood')}/><rect x="14" y="66" width="132" height="10" rx="5" ${F('dark')} opacity=".6"/>
+ <circle cx="64" cy="100" r="5.5" ${F('dark')}/><circle cx="98" cy="100" r="5.5" ${F('dark')}/><path d="M66 120 Q82 132 98 118" ${SK('dark',4)}/>
+ <line x1="-10" y1="250" x2="-58" y2="300" ${SK('wood',14)}/><circle cx="18" cy="220" r="44" ${F('glass')} opacity=".6"/><circle cx="18" cy="220" r="44" ${SK('dark',10)}/>
+</g>
+<rect x="1350" y="410" width="196" height="52" rx="26" ${F('paper')}/>${TXT(1408,445,'線索',22,'sc-dark')}<rect x="1438" y="428" width="90" height="14" rx="7" ${F('gray')} opacity=".4"/><rect x="1438" y="428" width="22" height="14" rx="7" ${FV('pop')}/>
+<rect x="470" y="770" width="660" height="128" rx="26" ${F('paper')}/><rect x="470" y="770" width="660" height="128" rx="26" style="fill:none;stroke:var(--card-line);stroke-width:4;stroke-dasharray:14 10"/>
+${TXT(500,802,'STATEMENT · 你的證詞',17,'muted','start',700)}
+${[[500,236],[752,150],[918,190]].map(([x,w])=>`<rect x="${x}" y="816" width="${w}" height="62" rx="14" style="fill:none;stroke:var(--card-line);stroke-width:3;stroke-dasharray:8 7"/>${TXT(x+w/2,858,'?',32,'muted','middle',700)}`).join('')}
+<rect x="1150" y="790" width="40" height="40" rx="10" style="fill:var(--card);stroke:var(--card-line);stroke-width:3" transform="rotate(12 1170 810)"/>
+<rect x="420" y="820" width="40" height="40" rx="10" style="fill:var(--card);stroke:var(--card-line);stroke-width:3" transform="rotate(-14 440 840)"/>
+</svg>`,
+museum:`<svg viewBox="0 0 640 220" role="img" aria-label="羅浮宮第 5 展間，牆上的畫框空了，地上拉起封鎖線">
+<rect x="-800" y="-200" width="2240" height="620" ${F('wall')}/><rect x="-800" y="160" width="2240" height="260" ${F('floor')}/><rect x="-800" y="150" width="2240" height="10" ${F('wall2')}/>
+<polygon points="320,0 250,150 390,150" ${F('paper')} opacity=".45"/>
+<rect x="236" y="34" width="168" height="112" rx="4" ${F('frame')}/><rect x="250" y="48" width="140" height="84" ${F('wall2')}/>
+${TXT(320,104,'?',48,'sc-gray')}
+<rect x="430" y="70" width="70" height="26" rx="4" ${F('dark')}/>${TXT(465,89,'ROOM 5',13,'sc-paper')}
+<rect x="60" y="54" width="90" height="70" rx="3" ${F('frame')}/><rect x="70" y="64" width="70" height="50" ${F('blue')}/><circle cx="92" cy="84" r="9" ${F('paper')}/>
+<g transform="rotate(-6 320 186)"><rect x="-800" y="176" width="2240" height="22" ${FV('tape')}/>${TXT(160,192,'POLICE LINE · DO NOT CROSS',14,'tape-ink','middle',700)}${TXT(470,192,'POLICE LINE · DO NOT CROSS',14,'tape-ink','middle',700)}</g>
+<g ${F('dark')} opacity=".35"><ellipse cx="540" cy="208" rx="7" ry="4"/><ellipse cx="565" cy="200" rx="7" ry="4"/><ellipse cx="590" cy="210" rx="7" ry="4"/><ellipse cx="615" cy="202" rx="7" ry="4"/></g>
+</svg>`,
+L1:`<svg viewBox="0 0 640 220" role="img" aria-label="警局報案台，警察坐在桌子後面">
+<rect x="-800" y="-200" width="2240" height="620" ${F('sky')}/><rect x="-800" y="176" width="2240" height="244" ${F('floor')}/>
+<rect x="40" y="30" width="120" height="96" rx="6" ${F('paper')}/><g ${F('gray')} opacity=".5"><rect x="48" y="40" width="104" height="8"/><rect x="48" y="56" width="104" height="8"/><rect x="48" y="72" width="104" height="8"/><rect x="48" y="88" width="104" height="8"/><rect x="48" y="104" width="104" height="8"/></g>
+<rect x="250" y="16" width="140" height="34" rx="8" ${F('blue')}/>${TXT(320,40,'POLICE',20,'sc-paper','middle',700)}
+<circle cx="520" cy="62" r="30" ${F('paper')}/><circle cx="520" cy="62" r="30" ${SK('dark',4)}/><path d="M520 62 L520 42 M520 62 L536 62" ${SK('dark',4)}/>${TXT(520,112,'4:00 PM',13,'sc-dark')}
+<rect x="282" y="62" width="76" height="80" rx="34" ${F('blue')}/><circle cx="320" cy="72" r="24" ${F('skin')}/>
+<path d="M294 58 Q320 36 346 58 L346 64 L294 64 Z" ${F('dark')}/><circle cx="320" cy="52" r="5" ${FV('tape')}/>
+<circle cx="312" cy="72" r="2.6" ${F('dark')}/><circle cx="328" cy="72" r="2.6" ${F('dark')}/><path d="M311 82 Q320 89 329 82" ${SK('dark',2.5)}/>
+<rect x="150" y="128" width="340" height="56" rx="6" ${F('wood')}/><rect x="150" y="122" width="340" height="12" rx="4" ${F('frame')}/>
+<rect x="400" y="84" width="62" height="40" rx="4" ${F('dark')}/><rect x="405" y="89" width="52" height="30" ${F('glass')}/><rect x="426" y="124" width="10" height="6" ${F('dark')}/>
+<rect x="190" y="104" width="54" height="20" rx="2" ${F('paper')} transform="rotate(-8 217 114)"/><rect x="250" y="106" width="16" height="18" rx="3" ${F('red')}/>
+<g><rect x="508" y="132" width="110" height="36" rx="18" ${F('paper')}/><path d="M518 160 L506 176 L530 164 Z" ${F('paper')}/>${TXT(563,156,'Who are you?',15,'sc-dark')}</g>
+</svg>`,
+L2:`<svg viewBox="0 0 640 220" role="img" aria-label="記憶門，周圍飄著不同時間的時鐘">
+<rect x="-800" y="-200" width="2240" height="620" ${F('dark')}/><g ${F('paper')} opacity=".7"><circle cx="60" cy="30" r="2"/><circle cx="140" cy="80" r="1.6"/><circle cx="590" cy="40" r="2"/><circle cx="520" cy="110" r="1.6"/><circle cx="210" cy="24" r="1.4"/><circle cx="430" cy="20" r="1.8"/></g>
+<rect x="-800" y="190" width="2240" height="230" ${F('wall2')}/>
+<ellipse cx="320" cy="118" rx="96" ry="96" style="fill:var(--tape)" opacity=".18"/>
+<path d="M262 190 L262 82 Q262 40 320 40 Q378 40 378 82 L378 190 Z" ${F('wood')}/><path d="M276 190 L276 86 Q276 54 320 54 Q364 54 364 86 L364 190 Z" ${F('frame')}/>
+<path d="M320 54 Q364 54 364 86 L364 190 L320 190 Z" style="fill:var(--tape)" opacity=".55"/><circle cx="340" cy="128" r="6" ${F('dark')}/>
+<g>${[[90,70,'2:00'],[170,140,'2:20'],[470,70,'2:31'],[555,145,'2:35']].map(([x,y,t])=>`<circle cx="${x}" cy="${y}" r="30" ${F('paper')}/><circle cx="${x}" cy="${y}" r="30" ${SK('blue',3)}/>${TXT(x,y+6,t,16,'sc-dark')}`).join('')}</g>
+<g ${F('paper')}><circle cx="138" cy="104" r="5"/><circle cx="210" cy="108" r="4"/><circle cx="430" cy="104" r="5"/><circle cx="505" cy="112" r="4"/></g>
+<rect x="282" y="12" width="76" height="26" rx="13" style="fill:var(--pop)"/>${TXT(320,31,'2:30',17,'sc-paper','middle',700)}
+</svg>`,
+L3:`<svg viewBox="0 0 640 220" role="img" aria-label="案發現場：玻璃破了、後門開著、地上有一頂灰色帽子、監視器被布蓋住">
+<rect x="-800" y="-200" width="2240" height="620" ${F('wall')}/><rect x="-800" y="166" width="2240" height="254" ${F('floor')}/>
+<rect x="250" y="30" width="120" height="84" rx="4" ${F('frame')}/><rect x="262" y="42" width="96" height="60" ${F('wall2')}/>
+<rect x="70" y="120" width="90" height="56" ${F('wood')}/><rect x="74" y="56" width="82" height="66" rx="3" ${F('glass')} opacity=".85"/>
+<path d="M90 64 L112 92 L100 112 M112 92 L140 78 M112 92 L130 118" ${SK('dark',2.5)}/>
+<g ${F('glass')}><polygon points="60,182 72,176 70,188"/><polygon points="150,190 162,184 160,196"/><polygon points="110,196 118,190 122,200"/></g>
+<rect x="500" y="40" width="96" height="130" ${F('dark')}/><rect x="506" y="46" width="84" height="124" style="fill:var(--tape)" opacity=".5"/>
+<polygon points="506,46 556,60 556,182 506,170" ${F('wood')}/><circle cx="546" cy="118" r="4" ${F('frame')}/>
+<ellipse cx="452" cy="186" rx="28" ry="7" ${F('gray')}/><path d="M432 186 Q432 160 452 160 Q472 160 472 186 Z" ${F('gray')}/><rect x="432" y="178" width="40" height="5" ${F('dark')} opacity=".4"/>
+<rect x="30" y="20" width="40" height="22" rx="4" ${F('gray')}/><path d="M24 16 Q50 6 78 18 L82 48 Q52 40 22 50 Z" ${F('red')}/>
+${[[200,192,'1'],[410,198,'2'],[590,196,'3']].map(([x,y,t])=>`<polygon points="${x},${y-22} ${x+14},${y} ${x-14},${y}" style="fill:var(--tape)"/>${TXT(x,y-3,t,12,'tape-ink','middle',700)}`).join('')}
+</svg>`,
+boss:`<svg viewBox="0 0 640 220" role="img" aria-label="偵探證據板，貼著 Who、What、When、Where、How 便條紙，用紅線連起來">
+<rect x="-800" y="-200" width="2240" height="620" ${F('wall')}/><rect x="30" y="16" width="580" height="190" rx="10" ${F('wood')}/><rect x="40" y="26" width="560" height="170" rx="6" ${F('frame')} opacity=".55"/>
+<path d="M112 66 L320 110 L528 66 M320 110 L200 160 M320 110 L452 160" ${SK('red',2.5)}/>
+${[[112,66,'WHO','tape'],[528,66,'WHAT','pop'],[200,160,'WHEN','tape'],[452,160,'WHERE','pop']].map(([x,y,t,c],k)=>`<g transform="rotate(${k%2?5:-5} ${x} ${y})"><rect x="${x-42}" y="${y-24}" width="84" height="48" style="fill:var(--${c})"/>${TXT(x,y+7,t,17,'tape-ink','middle',700)}</g><circle cx="${x}" cy="${y-20}" r="5" ${F('red')}/>`).join('')}
+<rect x="282" y="78" width="76" height="64" ${F('paper')}/><circle cx="320" cy="102" r="12" ${F('dark')}/><rect x="302" y="116" width="36" height="22" rx="10" ${F('dark')}/>${TXT(320,160,'HOW?',15,'sc-paper','middle',700)}<circle cx="320" cy="82" r="5" ${F('red')}/>
+</svg>`,
+transfer:`<svg viewBox="0 0 640 220" role="img" aria-label="學校車棚，有一格腳踏車不見了">
+<rect x="-800" y="-200" width="2240" height="620" ${F('sky')}/><rect x="380" y="30" width="230" height="120" ${F('wall')}/><g ${F('glass')}><rect x="400" y="50" width="36" height="30"/><rect x="452" y="50" width="36" height="30"/><rect x="504" y="50" width="36" height="30"/><rect x="556" y="50" width="36" height="30"/><rect x="400" y="98" width="36" height="30"/><rect x="452" y="98" width="36" height="30"/><rect x="556" y="98" width="36" height="30"/></g><rect x="506" y="100" width="34" height="50" ${F('wood')}/>
+<path d="M394 30 L394 4" ${SK('dark',3)}/><rect x="394" y="4" width="30" height="18" ${F('red')}/>
+<rect x="-800" y="150" width="2240" height="70" ${F('gray')} opacity=".5"/>
+<rect x="30" y="96" width="320" height="10" rx="3" ${F('dark')}/><rect x="36" y="106" width="8" height="84" ${F('dark')}/><rect x="336" y="106" width="8" height="84" ${F('dark')}/>
+${bike(60,180)}${bike(160,180,true)}${bike(260,180)}
+<rect x="90" y="70" width="170" height="22" rx="11" ${F('green')}/>${TXT(175,86,'BIKE PARKING',13,'sc-paper','middle',700)}
+</svg>`,
+quiz:`<svg viewBox="0 0 640 220" role="img" aria-label="寫字板上的小測驗和鉛筆">
+<rect x="-800" y="-200" width="2240" height="620" ${F('sky')}/><rect x="230" y="20" width="180" height="190" rx="12" ${F('wood')}/><rect x="244" y="40" width="152" height="160" rx="4" ${F('paper')}/><rect x="284" y="12" width="72" height="22" rx="6" ${F('gray')}/>
+${[70,110,150].map((y,k)=>`<rect x="260" y="${y}" width="18" height="18" rx="3" ${SK('blue',3)}/><rect x="290" y="${y+5}" width="${90-k*14}" height="8" rx="4" ${F('gray')} opacity=".6"/>`).join('')}
+<path d="M264 79 L270 85 L282 70" ${SK('green',4)}/>
+<g transform="rotate(35 470 120)"><rect x="440" y="60" width="22" height="120" rx="3" style="fill:var(--tape)"/><polygon points="440,180 462,180 451,204" ${F('skin')}/><rect x="440" y="56" width="22" height="12" ${F('red')}/></g>
+${TXT(140,120,'3 題',34,'sc-blue','middle',700)}
+</svg>`,
+};
+function scene(key,small){return h('div',{class:'scene'+(small?' sm':''),html:SCENES[key]||''});}
+
+/* ============ STATE ============ */
+const S = {playId:null,player:'',startMs:0,startIso:'',events:[],stage:'intro',diff:1,sc:{},level:null,q:null,
+  scores:{},badges:{},evidence:0,modal:false,demo:false,fast:false,strategy:null,finished:false,saveState:'—',allPlays:null};
+function resetSc(){RULES.forEach(r=>S.sc[r]={stage:1,count:0,watch:null});}
+resetSc();
+
+/* ============ SOUND: synthesized music loop + effects (Web Audio, no audio files) ============ */
+const SND=(()=>{
+  let ctx=null,musicGain=null,sfxGain=null,timer=null,nextTime=0,step=0,on=true;
+  try{if(localStorage.getItem('witness_sound')==='off')on=false;}catch(e){}
+  const N=n=>440*Math.pow(2,(n-69)/12);
+  // two loops of 4 bars in eighths (MIDI notes, 0 = rest)
+  const SONGS={
+    // start screen and summary: bright C major, C–Am–F–G
+    home:{spb:60/120/2,lead:'triangle',leadVol:0.32,
+      bass:[48,0,55,0,48,0,55,0, 45,0,52,0,45,0,52,0, 41,0,48,0,41,0,48,0, 43,0,50,0,43,0,50,0],
+      mel :[76,0,79,0,81,79,76,0, 72,0,76,0,74,0,72,0, 77,0,81,0,79,77,76,0, 74,0,71,0,74,76,79,0]},
+    // during the case: sneaky detective groove in A minor
+    case:{spb:60/112/2,lead:'square',leadVol:0.22,
+      bass:[45,0,52,0,48,0,52,0, 41,0,48,0,45,0,48,0, 50,0,45,0,41,0,45,0, 40,0,47,0,44,0,47,0],
+      mel :[0,0,72,0,71,72,0,0, 0,0,69,0,0,72,0,0, 0,74,0,72,0,69,0,0, 68,0,71,0,76,0,0,0]}};
+  let current=null;
+  function ensure(){if(ctx)return true;const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return false;
+    try{ctx=new AC();musicGain=ctx.createGain();musicGain.gain.value=0.15;musicGain.connect(ctx.destination);
+      sfxGain=ctx.createGain();sfxGain.gain.value=0.16;sfxGain.connect(ctx.destination);}catch(e){ctx=null;return false;}return true;}
+  function tone(f,t,dur,type,dest,vol){const o=ctx.createOscillator(),g=ctx.createGain();o.type=type;o.frequency.setValueAtTime(f,t);
+    g.gain.setValueAtTime(0.0001,t);g.gain.exponentialRampToValueAtTime(vol,t+0.012);g.gain.exponentialRampToValueAtTime(0.0001,t+dur);
+    o.connect(g);g.connect(dest);o.start(t);o.stop(t+dur+0.03);}
+  // which loop fits the screen: bright one on the start screen, the three quizzes and the summary,
+  // detective one in the case, silence when the tab is hidden
+  const songFor=()=>{if(!on||document.hidden)return null;if(['intro','pre','post','transfer','summary'].includes(S.stage))return 'home';
+    return 'case';};
+  function schedule(){if(!ctx)return;const want=songFor();if(want!==current){current=want;step=0;nextTime=0;}if(!want)return;
+    const song=SONGS[want];if(ctx.state==='suspended')ctx.resume();if(nextTime<ctx.currentTime)nextTime=ctx.currentTime+0.05;
+    while(nextTime<ctx.currentTime+0.25){const b=song.bass[step%32],m=song.mel[step%32];
+      if(b)tone(N(b),nextTime,song.spb*0.85,'triangle',musicGain,0.9);
+      if(m)tone(N(m),nextTime,song.spb*0.6,song.lead,musicGain,song.leadVol);
+      step++;nextTime+=song.spb;}}
+  function start(){if(!on||!ensure())return;if(ctx.state==='suspended')ctx.resume();if(!timer)timer=setInterval(schedule,60);}
+  function sfx(kind){if(!on||!ensure())return;if(ctx.state==='suspended')ctx.resume();const t=ctx.currentTime+0.01;
+    if(kind==='correct')[72,76,79].forEach((n,i)=>tone(N(n),t+i*0.08,0.2,'triangle',sfxGain,0.7));
+    else if(kind==='wrong'){const o=ctx.createOscillator(),g=ctx.createGain();o.type='sine';o.frequency.setValueAtTime(190,t);o.frequency.exponentialRampToValueAtTime(85,t+0.24);
+      g.gain.setValueAtTime(0.7,t);g.gain.exponentialRampToValueAtTime(0.0001,t+0.3);o.connect(g);g.connect(sfxGain);o.start(t);o.stop(t+0.32);}
+    else if(kind==='clue')[84,88,91].forEach((n,i)=>tone(N(n),t+0.25+i*0.06,0.14,'sine',sfxGain,0.45));
+    else if(kind==='badge')[67,72,76,79,84].forEach((n,i)=>tone(N(n),t+i*0.11,i===4?0.6:0.15,'square',sfxGain,0.28));}
+  function setOn(v){on=v;try{localStorage.setItem('witness_sound',v?'on':'off');}catch(e){}if(v)start();renderSoundBtn();
+    if(S.playId)log('sound_toggled',{on:v});}
+  return {start,sfx,setOn,isOn:()=>on};
+})();
+function renderSoundBtn(){const b=$('#sndBtn');if(!b)return;const on=SND.isOn();b.setAttribute('aria-pressed',String(on));b.classList.toggle('pri',false);
+  b.innerHTML=on?'<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" style="vertical-align:-3px;margin-right:4px"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>音樂 開'
+    :'<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" style="vertical-align:-3px;margin-right:4px"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M17 9l5 6M22 9l-5 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>音樂 關';}
+
+/* ============ HELPERS ============ */
+const $ = (s,el=document)=>el.querySelector(s);
+const app = $('#app');
+function h(tag,attrs,...kids){const el=document.createElement(tag);for(const [k,v] of Object.entries(attrs||{})){if(v==null||v===false)continue;if(k==='class')el.className=v;else if(k==='html')el.innerHTML=v;else if(k.startsWith('on'))el.addEventListener(k.slice(2),v);else el.setAttribute(k,v===true?'':v);}for(const k of kids.flat()){if(k==null||k===false)continue;el.append(k instanceof Node?k:document.createTextNode(String(k)));}return el;}
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
+const cap=s=>s?s[0].toUpperCase()+s.slice(1):s;
+const sentence=arr=>cap(arr.join(' '))+'.';
+function toast(msg,ms=2600){const t=h('div',{class:'toast',role:'status'},msg);document.body.append(t);setTimeout(()=>t.remove(),ms);}
+function npc(who,name,...content){return h('div',{class:'npc'},h('div',{class:'av '+who,'aria-hidden':'true'},{officer:'👮',leo:'🕵️',mia:'👧'}[who]),h('div',{class:'bubble'},h('div',{class:'nm'},name),...content));}
+const NPCN = {officer:'Officer Martin · 警察',leo:'Leo · 偵探搭檔',mia:'Mia · 另一位目擊者'};
+
+/* ============ LOGGING + SHARED DATABASE ============ */
+let DB=null, DL=null;
+function log(event,data){const e=Object.assign({i:S.events.length,t:Date.now()-S.startMs,ts:new Date().toISOString(),event,stage:S.stage,q:S.q?S.q.def.id:null},data||{});S.events.push(e);scheduleSave();renderDemo();return e;}
+let saveTimer=null,saving=false,dirty=false;
+function scheduleSave(){dirty=true;clearTimeout(saveTimer);saveTimer=setTimeout(flush,1500);}
+async function flush(){if(!DB||!S.playId||saving||!dirty)return;saving=true;dirty=false;
+  try{await DB.doc('plays/'+S.playId).set({player:S.player,startedAt:S.startIso,updatedAt:new Date().toISOString(),finished:S.finished,summary:summary(),events:S.events});S.saveState='已儲存 '+new Date().toLocaleTimeString();}
+  catch(e){S.saveState='儲存失敗（'+(e&&e.code||'unknown')+'）';if(e&&e.code==='unavailable')dirty=true;}
+  saving=false;renderDemo();if(dirty)scheduleSave();}
+(async()=>{if(!window.claude||!window.claude.use)return;try{DB=await window.claude.use('db');}catch(e){DB=null;}try{DL=await window.claude.use('downloads');}catch(e){DL=null;}renderDemo();if(DB&&S.playId)scheduleSave();})();
+
+/* ============ HEADER ============ */
+function renderTop(){
+  $('#who').textContent=S.player?('證人：'+S.player):'';
+  const idx=STAGES.findIndex(s=>s[0]===S.stage);
+  $('#track').replaceChildren(...STAGES.map((s,i)=>h('span',{class:i<idx||S.stage==='summary'?'done':i===idx?'now':''},s[1])));
+  $('#evbar').style.width=(S.evidence/12*100)+'%';$('#evtxt').textContent=S.evidence+' / 12';
+}
+function plusOne(){SND.sfx('clue');const r=$('#evid').getBoundingClientRect();const el=h('div',{class:'plus',style:`left:${r.left+r.width/2-20}px;top:${r.top+4}px`},'+1 🔍');document.body.append(el);setTimeout(()=>el.remove(),1200);}
+function flashEvidence(){const e=$('#evid');e.classList.add('flash');setTimeout(()=>e.classList.remove('flash'),2400);}
+
+/* ============ MODAL ============ */
+function modal({title,who,body,actions,wide}){return new Promise(res=>{S.modal=true;
+  const ov=h('div',{class:'ov'});const box=h('div',{class:'mdl'+(wide?' wide':''),role:'dialog','aria-modal':'true'});
+  if(who)box.append(npc(who,NPCN[who]));if(title)box.append(h('h3',{},title));
+  const b=h('div',{class:'mbody'});[].concat(body||[]).forEach(x=>x&&b.append(x));box.append(b);
+  const act=h('div',{class:'mact'});
+  const close=v=>{ov.remove();S.modal=false;if(S.q)S.q.idle=0;res(v);};
+  (actions||[{label:'知道了',primary:true,value:true}]).forEach(a=>{const btn=h('button',{class:'btn'+(a.primary?' pri':''),type:'button',onclick:()=>{if(a.check&&!a.check())return;close(a.value!==undefined?a.value:a.label);}},a.label);if(a.disabled)btn.disabled=true;a.el=btn;act.append(btn);});
+  box.append(act);ov.append(box);document.body.append(ov);setTimeout(()=>{const p=act.querySelector('.pri:not(:disabled)')||act.querySelector('button');p&&p.focus();},30);});}
+
+/* ============ INTRO ============ */
+function intro(){
+  S.stage='intro';renderTop();
+  const name=h('input',{type:'text',id:'pname',maxlength:'24',placeholder:'例如：小安 或 學號',autocomplete:'off'});
+  const go=()=>{const v=name.value.trim();if(!v){name.focus();toast('先告訴我你的暱稱吧！');return;}start(v);};
+  name.addEventListener('keydown',e=>{if(e.key==='Enter')go();});
+  app.replaceChildren(
+    h('div',{class:'scene hero',html:SCENES.home}),
+    h('div',{class:'lvl-h'},h('h2',{},'大事不好！羅浮宮的名畫被偷走了！')),
+    h('p',{class:'lead'},'你是台科國中到法國的交換生。今天下午 2:30，羅浮宮突然停電，你親眼看到一個高個子男子抱著名畫〈藍色花園〉溜走！現在只有你能用英文跟警察說清楚，幫忙抓到小偷。'),
+    h('p',{class:'lead'},'玩法很簡單：點單字卡，放進證詞欄，排出一句英文。放錯了？再點一下就能拿回來。'),
+    npc('leo',NPCN.leo,h('div',{class:'say'},'嗨！我是你的偵探搭檔 Leo。卡關的時候我會出來幫忙。每答對一題就多一條線索，集滿 12 條就能破案！')),
+    h('div',{class:'field'},h('label',{for:'pname'},'偵探，你的暱稱或學號是？'),name),
+    h('div',{class:'row'},h('button',{class:'btn pri big',type:'button',onclick:go},'出發辦案！'),h('span',{class:'tip'},'暖身小測驗 → 三關 → Boss → 破案後小測驗 → 新案件，大約 15 分鐘'))
+  );
+  setTimeout(()=>name.focus({preventScroll:true}),50);
+}
+function start(name){
+  S.player=name;S.startMs=Date.now();S.startIso=new Date().toISOString();S.events=[];S.diff=1;resetSc();S.scores={};S.badges={};S.evidence=0;S.finished=false;S.strategy=null;
+  S.playId='p'+Date.now().toString(36)+Math.random().toString(36).slice(2,7);
+  SND.start();log('session_start',{player:name,db:!!DB,sound:SND.isOn()});goto('pre');
+}
+function goto(stage){S.q=null;S.level=null;S.stage=stage;renderTop();
+  if(stage==='pre')assessIntro('pre');else if(stage==='post')assessIntro('post');else if(stage==='transfer')assessIntro('transfer');
+  else if(stage==='summary')renderSummary();else levelIntro(stage);renderDemo();}
+const NEXT = {pre:'L1',L1:'L2',L2:'L3',L3:'boss',boss:'post',post:'transfer',transfer:'summary'};
+
+/* ============ ASSESSMENTS (pre / post / transfer) ============ */
+const ASSESS = {
+  pre:{title:'暖身小測驗',text:'辦案前先暖身！一共 3 題，照中文意思排出英文句子。每題只能送出一次，也不會馬上告訴你對錯，輕鬆作答就好。'},
+  post:{title:'破案後小測驗',text:'辛苦了，大偵探！最後再做 3 題，看看你變得多厲害。一樣每題只能送出一次，沒有提示。'},
+  transfer:{title:'新案件 · 學校腳踏車不見了！',text:'你回到台灣，結果停在學校的腳踏車竟然不見了！學校警衛要問你 3 個問題。這次沒有提示、也沒有動詞圖鑑，用你在巴黎練出來的偵探功力自己判斷吧！'},
+};
+function assessIntro(key){const a=ASSESS[key];
+  app.replaceChildren(scene(key==='transfer'?'transfer':'quiz'),h('div',{class:'lvl-h'},h('h2',{},a.title)),h('p',{class:'lead'},a.text),
+    h('button',{class:'btn pri',type:'button',onclick:()=>{S.level={key,assess:true,queue:D[key].map(d=>({def:d})),results:[],seq:0,hints:0,lastTrig:{}};log('level_start',{assessment:true});nextQuestion();}},'開始作答'));}
+
+/* ============ LEVELS ============ */
+function levelIntro(key){const m=META[key];
+  app.replaceChildren(scene(key),
+    h('div',{class:'lvl-h'},h('h2',{},m.title),h('span',{class:'tag'},m.sub)),
+    npc('officer',NPCN.officer,h('div',{class:'say'},m.intro)),
+    h('button',{class:'btn pri big',type:'button',onclick:()=>startLevel(key,'main')},key==='boss'?'挑戰 Boss！':'進入關卡'));}
+async function startLevel(key,set){
+  const list = key==='boss'?D.boss:(set==='main'?D[key]:D[key+'b']);
+  S.stage=key;renderTop();
+  S.level={key,set,queue:list.map(d=>({def:d})),results:[],seq:0,hints:0,consecWrong:0,codes:[],codeCount:{},noCheckStreak:0,skipStreak:0,toolOpened:false,lastTrig:{},anyScaffold:false,r4:false,labelNext:false,narrowNext:false,stratTip:null};
+  const plan = await planModal(key);
+  log('level_start',{set,difficulty:DIFF[S.diff],plan_strategy:plan.strategy,predicted_difficulty:plan.predict});
+  if(!S.strategy||S.strategy!==plan.strategy){log(S.strategy?'strategy_changed':'strategy_selected',{from:S.strategy,to:plan.strategy,when:'plan'});S.strategy=plan.strategy;}
+  if(key==='L2')return timelineTask();
+  if(key==='boss')return clueTask();
+  nextQuestion();
+}
+async function planModal(key){
+  let strat=S.strategy,predict=null;
+  const sOpts=h('div',{class:'opts'});const pOpts=h('div',{class:'row'});
+  const acts=[{label:'開始作答',primary:true,check:()=>{if(!strat||!predict){toast('兩題都選好就能出發！');return false;}return true;}}];
+  const draw=()=>{sOpts.replaceChildren(...STRATS.map(s=>h('button',{type:'button',class:'opt'+(strat===s.id?' on':''),onclick:()=>{strat=s.id;draw();}},h('div',{},h('b',{},s.t),h('small',{},s.d)))));
+    pOpts.replaceChildren(...['時態','動詞變化','主動或被動','還不確定'].map(p=>h('button',{type:'button',class:'chip'+(predict===p?' on':''),onclick:()=>{predict=p;draw();}},p)));};
+  draw();
+  await modal({who:'leo',title:'偵探筆記 · 作戰計畫',wide:true,body:[
+    h('div',{class:'field'},h('label',{},'1. 這關你想用哪一招？'),sOpts),
+    h('div',{class:'field'},h('label',{},'2. 你猜這關最難的會是什麼？'),pOpts)],actions:[{label:'出發！',primary:true,check:acts[0].check}]});
+  return {strategy:strat,predict};
+}
+
+/* Level 2: order the timeline */
+function timelineTask(){
+  const events=shuffle(TIMELINE.map((e,i)=>({i,e})));let order=[];let tries=0;
+  const draw=(msg)=>{
+    const pool=h('div',{class:'tl'},...events.filter(x=>!order.includes(x)).map(x=>h('button',{type:'button',class:'ev',onclick:()=>{order.push(x);S.level&&touch();draw();}},h('span',{},x.e[1]))));
+    const placed=h('div',{class:'tl'},...order.map((x,k)=>h('button',{type:'button',class:'ev',onclick:()=>{order.splice(k,1);draw();}},h('span',{class:'tm'},'#'+(k+1)),h('span',{},x.e[1]))));
+    app.replaceChildren(scene('L2',true),h('div',{class:'lvl-h'},h('h2',{},META.L2.title),h('span',{class:'tag'},'排時間軸')),
+      npc('officer',NPCN.officer,h('div',{class:'say'},'你看到了什麼？照發生的順序排好！點一下事件，就會放進時間軸。')),
+      msg||'',h('div',{class:'stats',style:'grid-template-columns:repeat(auto-fit,minmax(240px,1fr))'},
+        h('div',{class:'field'},h('label',{},'你記得的事件'),pool),h('div',{class:'field'},h('label',{},'時間軸（先發生的在上面）'),placed)),
+      h('div',{class:'row'},h('button',{class:'btn pri',type:'button',disabled:order.length<6,onclick:check},'確認順序')));};
+  const check=()=>{tries++;const ok=order.every((x,k)=>x.i===k);
+    log('answer_submitted',{task:'timeline',correct:ok,attempt:tries,order:order.map(x=>x.i)});
+    if(ok){SND.sfx('correct');toast('記憶拼回來了！時間軸已經放進工具列');S.level.timeline=true;nextQuestion();}
+    else{const firstWrong=order.findIndex((x,k)=>x.i!==k);SND.sfx('wrong');log('error_made',{code:'E6',task:'timeline',first_wrong_position:firstWrong+1});
+      order=order.slice(0,firstWrong);draw(h('div',{class:'fb bad'},`咦？第 ${firstWrong+1} 個開始怪怪的！排對的部分幫你留著了。想想看：燈熄掉之後，小偷才有機會做什麼？`));}};
+  draw();
+}
+/* Boss step 1: pick the 5W clues */
+function clueTask(){
+  let picked=new Set();let tries=0;let miaAsked=false;const order=shuffle(CLUES.map((c,i)=>i));
+  const draw=(msg)=>{app.replaceChildren(scene('boss',true),h('div',{class:'lvl-h'},h('h2',{},META.boss.title),h('span',{class:'tag'},'步驟一：挑線索')),
+    npc('officer',NPCN.officer,h('div',{class:'say'},'正式證詞要說清楚 Who、What、When、Where、How！下面 8 張線索卡裡混了幾張沒用的，挑出跟案情有關的。')),msg||'',
+    h('div',{class:'clues'},...order.map(i=>h('button',{type:'button',class:'clue'+(picked.has(i)?' on':''),onclick:()=>{picked.has(i)?picked.delete(i):picked.add(i);touch();draw(msg);}},CLUES[i].t))),
+    h('div',{class:'row'},h('button',{class:'btn pri',type:'button',onclick:check},'確認線索'),h('span',{class:'tip'},`已選 ${picked.size} 張`)));};
+  const check=async()=>{tries++;const wrong=[...picked].filter(i=>!CLUES[i].w);const missing=CLUES.map((c,i)=>i).filter(i=>CLUES[i].w&&!picked.has(i));
+    const ok=!wrong.length&&!missing.length;
+    log('answer_submitted',{task:'clues',correct:ok,attempt:tries,picked:[...picked].map(i=>CLUES[i].t)});
+    wrong.forEach(i=>log('error_made',{code:'E5',task:'clues',detail:'無關線索：'+CLUES[i].t}));
+    missing.forEach(i=>log('error_made',{code:'E5',task:'clues',detail:'缺少 '+CLUES[i].w}));
+    if(ok){SND.sfx('correct');toast('5W 全部到齊！開始寫證詞');nextQuestion();return;}
+    SND.sfx('wrong');
+    if(missing.length>=2&&S.sc.R6.stage<4&&!miaAsked){miaAsked=true;
+      const w=CLUES[missing[0]].w;const ask={Who:'你有說是誰做的嗎？',What:'你有說他做了什麼嗎？',When:'你有說是幾點嗎？',Where:'你有說在哪裡嗎？',How:'你有說他是怎麼下手的嗎？'}[w];
+      fireLog('R6','Boss 關 5W 缺 2 項以上');
+      await modal({who:'mia',body:h('div',{class:'say'},`我也有看到！不過我想問：${ask}`)});
+      log('peer_or_npc_interaction',{npc:'Mia',rule:'R6',content:'提醒缺少的 W：'+w});
+    }
+    draw(h('div',{class:'fb bad'},(wrong.length?`有 ${wrong.length} 張線索跟案情沒關係喔！`:'')+(missing.length?`還少了 ${missing.length} 個 W，再找找！`:'')));};
+  draw();
+}
+
+/* ============ QUESTION ENGINE ============ */
+function buildCards(def,diff,assess){
+  const n = assess?4:diff===0?2:diff===1?4:def.dis.length;
+  let list=[...def.ans[0].map(t=>({t,k:'ok'})),...def.dis.slice(0,n).map(([t])=>({t,k:'dis'}))];
+  (def.opt||[]).forEach(t=>list.push({t,k:'opt'}));
+  if(!assess&&diff===2)(def.hard||[]).forEach(([t])=>list.push({t,k:'hard'}));
+  return shuffle(list).map((c,i)=>({id:'c'+i,t:c.t,k:c.k}));
+}
+function nextQuestion(){
+  const L=S.level;
+  if(!L.queue.length)return L.assess?endAssess():endLevel();
+  const item=L.queue.shift();L.seq++;
+  const diff=L.assess?1:S.diff;
+  S.q={def:item.def,practice:!!item.practice,cards:buildCards(item.def,diff,L.assess),placed:[],locked:new Set(),submits:0,hintTier:0,
+    swaps:{},clears:0,checked:false,checklistUsed:false,idle:0,sinceSubmit:0,active:0,flags:new Set(),codes:new Set(),triggered:new Set(),
+    labeled:false,showCount:diff===0&&!L.assess,feedback:null,wrongCards:new Set(),glow:null,done:false,diff};
+  if(L.labelNext){S.q.labeled=L.labelNext;L.labelNext=false;}
+  log('question_start',{difficulty:L.assess?'標準（固定）':DIFF[diff],practice:S.q.practice,cards:S.q.cards.map(c=>c.t)});
+  renderQ();
+}
+function narrow(){const q=S.q;const subj=q.def.ans[0][0];const c=q.cards.find(c=>c.t===subj);if(c&&!q.placed.includes(c.id)){q.placed.unshift(c.id);q.locked.add(c.id);}}
+function touch(){if(S.q){S.q.idle=0;}}
+function placeCard(id){const q=S.q;if(q.done||q.placed.includes(id))return;q.placed.push(id);q.wrongCards.clear();touch();renderQ();}
+function removeAt(i){const q=S.q;if(q.done)return;const id=q.placed[i];if(q.locked.has(id))return;q.placed.splice(i,1);q.swaps[i]=(q.swaps[i]||0)+1;q.wrongCards.clear();touch();
+  if(q.swaps[i]>=3&&!S.level.assess){q.flags.add('R3');maybeTrigger(['R3'],{reason:`第 ${i+1} 格換卡 ${q.swaps[i]} 次`});}
+  renderQ();}
+function clearAll(){const q=S.q;if(q.done)return;q.placed=q.placed.filter(id=>q.locked.has(id));q.clears++;q.wrongCards.clear();touch();
+  log('answer_cleared',{clears:q.clears});
+  if(q.clears>=2&&!S.level.assess){q.flags.add('R2');maybeTrigger(['R2'],{reason:'句子列清空重排 2 次'});}
+  renderQ();}
+
+function renderQ(){
+  const q=S.q,L=S.level,def=q.def,assess=!!L.assess,m=META[L.key]||{};
+  const cardById=id=>q.cards.find(c=>c.id===id);
+  const header=h('div',{class:'lvl-h'},h('h2',{},assess?ASSESS[L.key].title:m.title),
+    h('span',{class:'sub'},q.practice?'':`第 ${Math.min(L.results.length+1,3)} / 3 題`),q.practice?h('span',{class:'tag prac'},'補充練習 · 不計分'):'',
+    !assess&&L.key!=='boss'?h('span',{class:'tag'},m.sub):'');
+  let prompt;
+  if(def.meaning)prompt=npc('officer','中文意思',h('div',{class:'say'},def.meaning));
+  else if(def.w)prompt=npc('officer',NPCN.officer,h('div',{class:'say'},'證詞第 '+(L.results.length+1)+' 句 · '+def.w),h('div',{class:'note'},'自己判斷這句該用哪一種時態'));
+  else prompt=npc('officer',L.key==='transfer'?'學校警衛':NPCN.officer,h('div',{class:'en'},def.ask),def.note?h('div',{class:'note'},'筆記：'+def.note):'');
+  // sentence strip
+  const strip=h('div',{class:'strip'+(q.anim?' '+q.anim:''),id:'strip'});q.anim=null;
+  const n=def.ans[0].length;
+  const roles=def.ans[0].map((c,i)=>SUBJ_ROLE(c,i,def));
+  const slots=Math.max(q.placed.length,(q.showCount||q.labeled)?n:0);
+  for(let i=0;i<slots;i++){
+    const id=q.placed[i];const lab=q.labeled==='full'&&i<n?h('span',{class:'lab'},roles[i]):'';
+    if(id){const c=cardById(id);strip.append(h('div',{class:'slot'},h('button',{type:'button',class:'card'+(q.locked.has(id)?' locked':'')+(q.wrongCards.has(id)?' wrong':''),'aria-label':'拿回 '+c.t,onclick:()=>removeAt(i)},c.t),lab));}
+    else strip.append(h('div',{class:'slot'},h('div',{class:'ph'}),lab));
+  }
+  if(!slots)strip.append(h('span',{class:'tip'},'點選下方卡片，組出你的證詞'));
+  strip.addEventListener('dragover',e=>{e.preventDefault();strip.classList.add('over');});
+  strip.addEventListener('dragleave',()=>strip.classList.remove('over'));
+  strip.addEventListener('drop',e=>{e.preventDefault();strip.classList.remove('over');const id=e.dataTransfer.getData('text/plain');if(id)placeCard(id);});
+  const pool=h('div',{class:'pool'},...q.cards.map(c=>h('button',{type:'button',class:'card'+(q.placed.includes(c.id)?' used':'')+(q.glow===c.t?' glow':''),draggable:'true',
+      ondragstart:e=>e.dataTransfer.setData('text/plain',c.id),onclick:()=>placeCard(c.id),tabindex:q.placed.includes(c.id)?'-1':null},c.t)));
+  // police self-check: full 4-item list only on Level 1's first question, a single button everywhere else
+  const must=mustCheck(), full=needFull();
+  let checkBox;
+  if(assess)checkBox=h('span',{class:'tip'},'每題只能送出一次');
+  else if(q.checked)checkBox=h('div',{class:'conf'},h('button',{class:'btn sm',type:'button',disabled:true},'✓ 已覆核'));
+  else checkBox=h('div',{class:'conf'},
+    h('button',{class:'btn'+(must?' pri':''),type:'button',disabled:q.done||!q.placed.length,onclick:()=>full?checklist(!must):quickCheck(!must)},full?'警察覆核（逐項檢查）':'覆核完成'),
+    must?h('span',{},'送出前請先覆核'):h('span',{},'送出前可以先檢查一次'));
+  const controls=h('div',{class:'controls'},checkBox,
+    h('div',{class:'row'},h('button',{class:'btn',type:'button',onclick:clearAll,disabled:q.done},'清空'),
+      h('button',{class:'btn pri',type:'button',onclick:submit,disabled:q.done||!q.placed.length||(must&&!q.checked)},q.done?'已完成':'送出證詞')));
+  const sceneKey=L.key==='transfer'?'transfer':(META[L.key]?L.key:null);
+  const parts=[sceneKey?scene(sceneKey,true):h('span',{class:'corner'},L.key.toUpperCase()),header,prompt];
+  if(q.feedback)parts.push(q.feedback);
+  if(q.labeled==='tip')parts.push(h('div',{class:'fb info'},'Officer：「先找主詞，再找動詞，最後放補充的資訊。」'));
+  parts.push(h('div',{class:'strip-wrap'},h('span',{class:'strip-lab'},'STATEMENT · 證詞'),strip),pool,controls);
+  if(!assess){
+    const hintsLeft=3-L.hints;
+    const tools=h('div',{class:'tools',id:'tools'},
+      h('button',{class:'btn sm',type:'button',disabled:hintsLeft<=0||q.done||q.hintTier>=3,onclick:hint},`提示（這關剩 ${hintsLeft} 次）`));
+    if(L.key!=='boss'){
+      tools.append(h('button',{class:'btn sm',type:'button',id:'t-verb',onclick:()=>openTool('verb',true)},'動詞圖鑑'));
+      if(m.tool==='be')tools.append(h('button',{class:'btn sm',type:'button',id:'t-be',onclick:()=>openTool('be',true)},'be 動詞表'));
+      if(m.tool==='timeline')tools.append(h('button',{class:'btn sm',type:'button',id:'t-tl',onclick:()=>openTool('timeline',true)},'時間軸'));
+      if(m.tool==='passive')tools.append(h('button',{class:'btn sm',type:'button',id:'t-pass',onclick:()=>openTool('passive',true)},'主動 → 被動'));
+    }
+    tools.append(h('button',{class:'btn sm',type:'button',disabled:q.done,onclick:skip},'跳過這題'));
+    parts.push(tools);
+    const strat=STRATS.find(s=>s.id===S.strategy);
+    if(strat)parts.push(h('div',{class:'tip'},'目前策略：',h('b',{},strat.t),' — '+strat.d));
+  }
+  app.replaceChildren(...parts);
+  renderDemo();
+}
+
+/* ---- judge (if–else, no AI) ---- */
+function judge(def,texts){
+  const opt=def.opt||[];const usedOpt=texts.filter(t=>opt.includes(t));const core=texts.filter(t=>!opt.includes(t));
+  const ok=def.ans.some(a=>a.length===core.length&&a.every((c,i)=>c.toLowerCase()===core[i].toLowerCase()));
+  if(ok)return{correct:true,errors:[],byUnneeded:usedOpt.length>0};
+  const dm=new Map([...def.dis,...(def.hard||[])]);const errs=[];
+  if(def.tense==='passive'&&!core.some(t=>BE.has(t)))errs.push({code:'E3',card:null,why:'被動缺 be 動詞'});
+  core.forEach(t=>{if(dm.has(t))errs.push({code:dm.get(t),card:t});});
+  (def.req||[]).forEach(r=>{if(!core.includes(r))errs.push({code:'E5',card:r,why:'缺少必要資訊'});});
+  if(!errs.length)errs.push({code:'E6',card:null,why:'順序錯或缺卡'});
+  const seen=new Set();return{correct:false,errors:errs.filter(e=>{const k=e.code+'|'+e.card;if(seen.has(k))return false;seen.add(k);return true;})};
+}
+
+async function submit(){
+  const q=S.q,L=S.level,assess=!!L.assess,m=META[L.key]||{};
+  if(q.done||!q.placed.length)return;
+  if(mustCheck()&&!q.checked){toast('送出前請先覆核');return;}
+  const texts=q.placed.map(id=>q.cards.find(c=>c.id===id).t);
+  const r=judge(q.def,texts);q.submits++;q.sinceSubmit=0;
+  log('answer_submitted',{answer:sentence(texts),cards:texts,correct:r.correct,attempt:q.submits,difficulty:assess?'標準（固定）':DIFF[q.diff],hint_tier:q.hintTier,checklist:q.checked,by_unneeded:r.byUnneeded||undefined});
+  r.errors.forEach(e=>{q.codes.add(e.code);log('error_made',{code:e.code,card:e.card,why:e.why||ERR_SHORT[e.code]});});
+  q.checked=false;
+  if(assess){q.done=true;L.results.push({id:q.def.id,correct:r.correct,answer:sentence(texts),right:sentence(q.def.ans[0]),ask:q.def.meaning||q.def.ask});setTimeout(nextQuestion,250);renderQ();return;}
+  if(r.correct)return onCorrect(r);
+  // wrong
+  const code=r.errors[0].code;
+  L.consecWrong++;L.codes.push(code);L.codeCount[code]=(L.codeCount[code]||0)+1;
+  if(L.r4&&S.sc.R4.stage<=1)await selfCheck(r.errors);
+  const isBoss=L.key==='boss';
+  q.wrongCards=new Set(isBoss?[]:q.placed.filter(id=>r.errors.some(e=>e.card===q.cards.find(c=>c.id===id).t)));
+  q.feedback=h('div',{class:'fb bad'},isBoss?h('span',{},h('b',{},'嗯…'),'這句還有地方怪怪的，自己再檢查一次！'):h('span',{},h('b',{},'差一點！'),ERR[code]),h('span',{class:'tip',style:'margin-left:auto'},`第 ${q.submits} / 3 次`));
+  if(q.submits>=3){return onFail();}
+  q.anim='shake';SND.sfx('wrong');renderQ();
+  // rule candidates in priority order
+  const last2=L.codes.slice(-2);const cands=[];
+  if(L.consecWrong>=3)cands.push(['R5','連續答錯 3 次']);
+  if(last2.length===2&&last2[0]===last2[1]&&['E1','E2','E3','E4'].includes(code))cands.push(['R1',`${ERR_SHORT[code]} 錯誤連續 2 次`]);
+  if(last2.length===2&&last2[0]==='E6'&&last2[1]==='E6')cands.push(['R2','語序錯連續 2 次']);
+  if(L.codeCount[code]>=3)cands.push(['R3',`${ERR_SHORT[code]} 錯誤累計 3 次`]);
+  if(L.noCheckStreak>=2)cands.push(['R4','連續 2 題沒有覆核就送出']);
+  if((code==='E2'||code==='E3')&&!L.toolOpened&&L.key!=='boss')cands.push(['R7',code==='E2'?'動詞變化錯且本關沒開過圖鑑':'主被動混淆且本關沒開過圖示']);
+  cands.forEach(([r])=>q.flags.add(r));
+  for(const [rule,reason] of cands){if(canTrigger(rule)){await fire(rule,{reason,code});break;}}
+}
+function onCorrect(r){
+  const q=S.q,L=S.level;q.done=true;L.consecWrong=0;L.skipStreak=0;
+  const indep=q.hintTier===0&&q.submits===1;
+  const cheer=['答對了！','太神了！','完美！','偵探級的答案！','漂亮！'][Math.floor(Math.random()*5)];
+  q.feedback=h('div',{class:'fb ok'},h('span',{},h('b',{},cheer),' '+sentence(q.def.ans[0])+(r.byUnneeded?'　（小技巧：不知道是誰做的，by someone 可以省略喔！）':'')));q.anim='yay';SND.sfx('correct');
+  if(r.byUnneeded)log('by_unneeded',{});
+  if(!q.practice){L.results.push({id:q.def.id,correct:true,independent:indep,submits:q.submits});S.evidence=Math.min(12,S.evidence+1);renderTop();flashEvidence();plusOne();}
+  afterQuestion(true,indep);renderQ();
+  setTimeout(()=>{if(S.q===q)nextQuestion();},1300);
+}
+async function onFail(){
+  const q=S.q,L=S.level;q.done=true;
+  q.feedback=h('div',{class:'fb info'},h('span',{},h('b',{},'正確答案是：'),sentence(q.def.ans[0])));
+  renderQ();
+  if(L.key!=='L1'&&canTrigger('R6')){q.flags.add('R6');await fire('R6',{reason:'同一題送出 3 次都錯'});}
+  if(!q.practice){L.results.push({id:q.def.id,correct:false,independent:false,submits:q.submits});
+    if(L.key!=='boss'){const src=L.set==='main'?D[L.key+'b']:D[L.key];const idx=(L.set==='main'?D[L.key]:D[L.key+'b']).findIndex(d=>d.id===q.def.id);
+      if(src[idx])L.queue.unshift({def:src[idx],practice:true});}}
+  afterQuestion(false,false);
+  await modal({who:'officer',body:[h('div',{class:'say'},'沒關係，這題真的有點難！正確的說法是：'),h('div',{class:'en'},sentence(q.def.ans[0])),L.queue[0]&&L.queue[0].practice?h('div',{class:'tip'},'等一下有一題很像的補充練習，不算分，放輕鬆！'):'']});
+  nextQuestion();
+}
+function skip(){const q=S.q,L=S.level;if(q.done)return;q.done=true;
+  log('answer_submitted',{skipped:true,correct:false,attempt:q.submits+1});L.skipStreak++;L.consecWrong++;
+  if(!q.practice)L.results.push({id:q.def.id,correct:false,independent:false,skipped:true});
+  if(L.skipStreak>=2)q.flags.add('R5');
+  afterQuestion(false,false);
+  nextQuestion();
+  if(L.skipStreak>=2&&S.q&&S.q!==q&&!S.q.done&&S.level===L&&canTrigger('R5'))fire('R5',{reason:'連按跳過 2 次'});}
+function afterQuestion(correct,indep){
+  const L=S.level,q=S.q;
+  if(q.checklistUsed)L.noCheckStreak=0;else L.noCheckStreak++;
+  // DDA: one step per question
+  if(!q.practice){
+    const before=S.diff;
+    if(correct&&indep)S.diff=Math.min(2,S.diff+1);
+    else if(!correct&&L.anyScaffold)S.diff=Math.max(0,S.diff-1);
+    if(S.diff!==before)log('dda_change',{from:DIFF[before],to:DIFF[S.diff],reason:correct?'第一次送出就答對且沒用提示':'送出 3 次仍錯且已給過鷹架'});
+  }
+  // fading check
+  RULES.forEach(r=>{const sc=S.sc[r];if(!sc.watch||q.triggered.has(r))return;
+    const recurred=r==='R1'?q.codes.has(sc.watch.code):q.flags.has(r);
+    if(recurred)sc.watch.clean=0;else{sc.watch.clean++;if(sc.watch.clean>=2){sc.stage=Math.min(4,sc.stage+1);sc.watch=null;log('scaffold_faded',{rule:r,scaffold:RNAME[r],new_stage:sc.stage});}}});
+}
+
+/* ---- scaffolds ---- */
+function canTrigger(r){const L=S.level,q=S.q;if(!L||L.assess||!q)return false;const sc=S.sc[r];if(sc.stage>=4)return false;
+  if(q.triggered.has(r))return false;const last=L.lastTrig[r];if(last!=null&&L.seq<last+2)return false;
+  if((r==='R3'||r==='R6')&&L.key==='L1')return false;if(r==='R7'&&L.key==='boss')return false;return true;}
+function fireLog(r,reason){const sc=S.sc[r];sc.count++;if(S.level){S.level.anyScaffold=true;S.level.lastTrig[r]=S.level.seq;}
+  log('scaffold_shown',{rule:r,scaffold:RNAME[r],scaffold_stage:sc.stage,reason});if(S.demo)toast(`${r} ${RNAME[r]}鷹架觸發：${reason}`,3200);}
+async function maybeTrigger(list,ctx){for(const r of list){if(canTrigger(r)){await fire(r,ctx);return;}}}
+async function fire(r,ctx){
+  const q=S.q,L=S.level,sc=S.sc[r];q.triggered.add(r);sc.watch={clean:0,code:ctx.code};fireLog(r,ctx.reason);
+  const st=sc.stage;
+  if(r==='R1'){const ls=LESSON[ctx.code]||LESSON.E1;
+    if(st>=3){q.feedback=h('div',{class:'fb info'},'Officer：「'+ls.t+'。」');renderQ();log('scaffold_response',{rule:r,response:'one_line'});return;}
+    const body=[h('div',{class:'lesson'},h('b',{},ls.t),...ls.l.map(x=>h('div',{class:'en',html:x})))];
+    if(st===1){let pick=null;const opts=h('div',{class:'row'});const draw=()=>opts.replaceChildren(...ls.o.map(o=>h('button',{type:'button',class:'chip'+(pick===o?' on':''),onclick:()=>{pick=o;draw();}},o)));draw();
+      body.push(h('div',{class:'field'},h('label',{},'小測驗：'+ls.q),opts));
+      await modal({who:'officer',title:'案情小教室',body,actions:[{label:'確認',primary:true,check:()=>{if(!pick){toast('先選一個答案');return false;}return true;}}]});
+      log('scaffold_response',{rule:r,check_question:ls.q,answer:pick,correct:pick===ls.a});
+      if(pick!==ls.a)await modal({who:'officer',body:h('div',{class:'say'},'答案是「'+ls.a+'」。再看一次上面的規則，然後回去改你的證詞。')});
+    }else{await modal({who:'officer',title:'案情小教室',body});log('scaffold_response',{rule:r,response:'read_lesson'});}
+  }
+  else if(r==='R2'){
+    if(st===1){q.labeled='full';L.labelNext='full';}else if(st===2){q.showCount=true;}else{q.labeled='tip';}
+    renderQ();log('scaffold_response',{rule:r,response:st===1?'labeled_slots':st===2?'slot_count':'one_line'});
+    if(st===1)toast('報案單已拆成格子：主詞 → 動詞 → 補充');
+  }
+  else if(r==='R3'){
+    if(st>=3){toast('換個方法試試看？例如先找時間詞，或先問主詞是不是做動作的人。',3500);log('scaffold_response',{rule:r,response:'one_line'});return;}
+    let pick=null;const opts=h('div',{class:'opts'});const draw=()=>opts.replaceChildren(...STRATS.map(s=>h('button',{type:'button',class:'opt'+(pick===s.id?' on':''),onclick:()=>{pick=s.id;draw();}},h('div',{},h('b',{},s.t),st===1?h('small',{},s.d):''))));draw();
+    await modal({who:'leo',title:'偵探筆記 · 策略卡',body:[h('div',{class:'say'},'一直換卡片碰運氣不太有效。挑一張策略卡，用它來判斷下一步。'),opts],actions:[{label:'用這個策略',primary:true,check:()=>{if(!pick){toast('選一張策略卡');return false;}return true;}}]});
+    log('strategy_changed',{from:S.strategy,to:pick,when:'R3'});log('scaffold_response',{rule:r,response:'picked_strategy',strategy:pick,changed:pick!==S.strategy});S.strategy=pick;renderQ();
+  }
+  else if(r==='R4'){
+    if(st>=3){toast('送出前，先檢查一次再按「覆核完成」。');log('scaffold_response',{rule:r,response:'one_line'});return;}
+    L.r4=true;
+    await modal({who:'officer',title:'警察覆核模式',body:[h('div',{class:'say'},st===1?'接下來換你當警察。每題送出前要先檢查自己的證詞、按「覆核完成」；答錯時也請你先說說看錯在哪裡。':'接下來每題送出前，請先檢查自己的證詞，再按「覆核完成」。'),h('div',{class:'tip'},'觸發原因：'+ctx.reason)]});
+    log('scaffold_response',{rule:r,response:'checklist_mode_on'});renderQ();
+  }
+  else if(r==='R5'){
+    const narrowed=st===1;if(narrowed)narrow();
+    await modal({who:'leo',body:[h('div',{class:'say'},st===1?'辛苦了，這題有點難。我們先縮小目標：主詞我已經幫你放好，這次只要把動詞選對就好。':'先深呼吸，我們已經收集到 '+S.evidence+' 條線索了，再試一次。'),
+      h('div',{class:'evid'},h('span',{},'線索'),h('span',{class:'bar'},h('i',{style:'width:'+(S.evidence/12*100)+'%'})),h('span',{},S.evidence+' / 12'))]});
+    log('scaffold_response',{rule:r,response:narrowed?'narrowed_goal':'encouraged'});flashEvidence();renderQ();
+  }
+  else if(r==='R6'){
+    if(st>=2){await modal({who:'mia',body:h('div',{class:'say'},'我記得那時候是這樣說的：「'+sentence(q.def.ans[0])+'」。你覺得呢？')});log('peer_or_npc_interaction',{npc:'Mia',rule:r,content:'one_line'});return;}
+    const ans=q.def.ans[0];const vi=ans.indexOf(q.def.verb)>=0?ans.indexOf(q.def.verb):1;const wrongWord=q.def.dis[0][0];
+    const mia=ans.slice();mia[vi]=wrongWord;let pick=null;const chips=h('div',{class:'row'});
+    const draw=()=>chips.replaceChildren(...mia.map((w,i)=>h('button',{type:'button',class:'chip'+(pick===i?' on':''),onclick:()=>{pick=i;draw();}},w)));draw();
+    await modal({who:'mia',title:'比對另一位目擊者的證詞',body:[h('div',{class:'say'},'我也寫了一句，但我好像有地方寫錯了。你可以幫我找出來嗎？'),h('div',{class:'en'},sentence(mia)),chips],
+      actions:[{label:'就是這個',primary:true,check:()=>{if(pick==null){toast('點一下你覺得錯的那個字');return false;}return true;}}]});
+    const ok=pick===vi;
+    log('peer_or_npc_interaction',{npc:'Mia',rule:r,mia_sentence:sentence(mia),picked:mia[pick],correct:ok});
+    log('scaffold_response',{rule:r,response:'compared_testimony',correct:ok});
+    await modal({who:'mia',body:h('div',{class:'say'},ok?'對耶！應該是「'+ans[vi]+'」，不是「'+wrongWord+'」。謝謝你！':'嗯…我再看看，其實是「'+wrongWord+'」寫錯了，應該是「'+ans[vi]+'」。')});
+  }
+  else if(r==='R7'){
+    const tool=ctx.code==='E3'&&L.key==='L3'?'passive':'verb';const btn=$(tool==='passive'?'#t-pass':'#t-verb');
+    if(btn){btn.classList.add('flash');setTimeout(()=>btn.classList.remove('flash'),3200);}
+    if(st===1){await openTool(tool,false,q.def.verb);}else toast('可以打開「'+(tool==='passive'?'主動 → 被動':'動詞圖鑑')+'」查一下。');
+    log('scaffold_response',{rule:r,response:st===1?'opened_tool':'flashed_button',tool});
+  }
+  renderDemo();
+}
+async function checklist(voluntary){
+  const q=S.q,L=S.level,m=META[L.key];if(!q||q.done)return false;
+  const items=[0,1,2,3];const ticks=new Set();const acts=[{label:'取消',value:false},{label:'覆核完成',primary:true,value:true,disabled:true}];
+  const list=h('div',{class:'opts'});const draw=()=>{list.replaceChildren(...items.map(i=>h('button',{type:'button',class:'opt'+(ticks.has(i)?' on':''),onclick:()=>{ticks.has(i)?ticks.delete(i):ticks.add(i);draw();}},h('span',{},ticks.has(i)?'☑':'☐'),h('span',{},CHECK[i]))));if(acts[1].el)acts[1].el.disabled=ticks.size<items.length;};
+  draw();
+  const texts=q.placed.map(id=>q.cards.find(c=>c.id===id).t);
+  const v=await modal({who:'officer',title:'警察覆核',body:[h('div',{class:'say'},'送出前，請你當一次警察，逐項檢查自己的證詞。之後的題目，你只要自己在心裡檢查一遍，再按「覆核完成」。'),h('div',{class:'en',style:'font-family:var(--f-card)'},texts.length?sentence(texts):'（證詞還是空的）'),list],actions:acts});
+  if(v){q.checked=true;q.checklistUsed=true;log('self_check',{kind:'checklist_full',voluntary,items_checked:items.length});}
+  renderQ();return !!v;
+}
+function quickCheck(voluntary){const q=S.q;if(!q||q.done)return;q.checked=true;q.checklistUsed=true;touch();
+  log('self_check',{kind:'checklist_button',voluntary});renderQ();}
+function needFull(){const L=S.level,q=S.q;return !!(L&&q&&!L.assess&&L.key==='L1'&&L.seq===1&&!q.practice);}
+function mustCheck(){const L=S.level,q=S.q;if(!L||!q||L.assess||q.submits>0)return false;return L.key==='L1'||(L.r4&&S.sc.R4.stage<=2);}
+async function selfCheck(errors){
+  let pick=null;const opts=h('div',{class:'row'});const codes=['E1','E2','E3','E4','E5','E6'];
+  const draw=()=>opts.replaceChildren(...codes.map(c=>h('button',{type:'button',class:'chip'+(pick===c?' on':''),onclick:()=>{pick=c;draw();}},ERR_SHORT[c])),h('button',{type:'button',class:'chip'+(pick==='?'?' on':''),onclick:()=>{pick='?';draw();}},'不知道'));draw();
+  await modal({who:'officer',title:'你認為錯在哪？',body:[h('div',{class:'say'},'這句證詞有問題。先別急著改，你覺得是哪一種錯誤？'),opts],actions:[{label:'送出判斷',primary:true,check:()=>{if(!pick){toast('選一個');return false;}return true;}}]});
+  const actual=errors.map(e=>e.code);const match=actual.includes(pick);
+  log('self_check',{kind:'error_guess',guess:pick,actual,match});
+  if(match)toast('你判斷對了，去改吧！');
+}
+function hint(){const q=S.q,L=S.level;if(q.done||L.hints>=3||q.hintTier>=3)return;q.hintTier++;L.hints++;touch();
+  const t=q.def.tense;let msg;
+  if(q.hintTier===1)msg=h('span',{},h('b',{},'提示 1：'),HINT1[t]);
+  else if(q.hintTier===2)msg=h('span',{},h('b',{},'提示 2：'),HINT2[t]);
+  else{msg=h('span',{},h('b',{},'提示 3：'),'這句的動詞是「'+q.def.verb+'」，已經幫你標出來了。');q.glow=q.def.verb;}
+  q.feedback=h('div',{class:'fb info'},msg);
+  log('hint_used',{tier:q.hintTier,initiated:'player',hints_used_in_level:L.hints});renderQ();}
+async function openTool(kind,byPlayer,focusVerb){
+  const L=S.level;if(L)L.toolOpened=true;touch();
+  log('hint_used',{tool:{verb:'動詞圖鑑',be:'be 動詞表',timeline:'時間軸',passive:'主動被動轉換圖'}[kind],initiated:byPlayer?'player':'system'});
+  let body;
+  if(kind==='verb'){const key=VERB_KEY[focusVerb||(S.q&&S.q.def.verb)];
+    body=h('div',{class:'tblw'},h('table',{class:'mini'},h('thead',{},h('tr',{},h('th',{},'原形'),h('th',{},'中文'),h('th',{},'過去式'),h('th',{},'過去分詞'))),
+      h('tbody',{},...VERBS.map(v=>h('tr',{class:!byPlayer&&v[0]===key?'hl':''},h('td',{class:'en'},v[0]),h('td',{},v[3]),h('td',{class:'en'},v[1]),h('td',{class:'en'},v[2]))))));}
+  else if(kind==='be')body=h('table',{class:'mini'},h('thead',{},h('tr',{},h('th',{},'主詞'),h('th',{},'現在'),h('th',{},'一般動詞'))),h('tbody',{},
+      ...[['I','am','I wear'],['He / She / It','is','He wears（加 s）'],['You / We / They','are','They wear']].map(r=>h('tr',{},...r.map(x=>h('td',{class:'en'},x))))));
+  else if(kind==='timeline')body=h('div',{class:'tl'},...TIMELINE.map(e=>h('div',{class:'ev'},h('span',{class:'tm'},e[0]),h('span',{},e[1]))));
+  else body=[h('div',{class:'pchart'},h('div',{class:'box'},h('div',{class:'tip'},'主動：做事的人當主詞'),h('div',{},h('span',{class:'hi'},'He'),' stole ',h('span',{class:'hi'},'the painting'),'.')),
+      h('div',{class:'arrow','aria-hidden':'true'},'→'),h('div',{class:'box'},h('div',{class:'tip'},'被動：被處置的東西當主詞'),h('div',{},h('span',{class:'hi'},'The painting'),' was stolen (by him).'))),
+      h('div',{class:'tip'},'被動 = 主詞 ＋ was／were ＋ 過去分詞；不知道是誰做的或不重要，就省略 by…')];
+  await modal({title:{verb:'動詞圖鑑',be:'be 動詞表',timeline:'案發時間軸',passive:'主動 → 被動'}[kind],body,wide:kind==='verb'});
+}
+
+/* ---- level end ---- */
+async function endLevel(){
+  const L=S.level,key=L.key;const correct=L.results.filter(r=>r.correct).length;const indep=L.results.filter(r=>r.correct&&r.independent).length;
+  const passed=correct>=2&&(key!=='boss'||L.hints<=2);
+  let badge='none';if(passed){badge=key==='boss'?'gold':(indep>=2&&L.hints<=1)?'gold':(L.hints<=2)?'silver':'bronze';}
+  // reflection (evaluating)
+  let best=null;const opts=h('div',{class:'opts'});const txt=h('textarea',{id:'refl',maxlength:'120',placeholder:'例如：先找時間詞很好用！下次我會先看主詞'});
+  const draw=()=>opts.replaceChildren(...[...STRATS,{id:'none',t:'我沒有用特別的方法'}].map(s=>h('button',{type:'button',class:'opt'+(best===s.id?' on':''),onclick:()=>{best=s.id;draw();}},h('b',{},s.t))));draw();
+  await modal({who:'leo',title:'偵探筆記 · 破案心得',wide:true,body:[h('div',{class:'say'},`這關答對 ${correct} / 3 題！你覺得哪一招最好用？`),opts,h('div',{class:'field'},h('label',{for:'refl'},'下次你會怎麼做？（可以不填）'),txt)],
+    actions:[{label:'送出回顧',primary:true,check:()=>{if(!best){toast('選一個策略');return false;}return true;}}]});
+  log('reflection_submitted',{best_strategy:best,used_strategy:S.strategy,adjustment:txt.value.trim().slice(0,120)});
+  log('level_complete',{passed,correct,independent_correct:indep,hints:L.hints,badge,set:L.set});
+  if(passed){S.badges[key]=badge;SND.sfx('badge');}
+  const names={gold:'金',silver:'銀',bronze:'銅',none:'—'};
+  app.replaceChildren(h('span',{class:'corner'},key==='boss'?'FINAL':'LEVEL '+key.slice(1)),h('div',{class:'lvl-h'},h('h2',{},META[key].title+(passed?' · 過關！':' · 差一點點！'))),
+    h('div',{class:'row',style:'gap:20px'},h('div',{class:'badge '+badge},passed?(key==='boss'?'金牌證人':names[badge]+'徽章'):'未通關'),
+      h('div',{class:'stats',style:'flex:1;min-width:220px'},h('div',{class:'stat'},h('div',{class:'k'},'答對'),h('div',{class:'v'},correct+' / 3')),h('div',{class:'stat'},h('div',{class:'k'},'獨立答對（一次就對、沒用提示）'),h('div',{class:'v'},String(indep))),h('div',{class:'stat'},h('div',{class:'k'},'提示用量'),h('div',{class:'v'},L.hints+' / 3')))),
+    passed?npc('officer',NPCN.officer,h('div',{class:'say'},key==='boss'?'太厲害了！你的證詞又完整又清楚，我們已經鎖定小偷了！最後再做幾題小測驗吧。':['做得好！下一站：回想案發經過。','漂亮！我們回案發現場看看。','線索越來越多了，準備挑戰 Boss！'][['L1','L2','L3'].indexOf(key)])):
+      npc('leo',NPCN.leo,h('div',{class:'say'},key==='boss'?'證詞還差一點點！我們重新整理一次，這次一定可以！':'只要答對 2 題就能過關！換一組新題目，再拚一次吧！')),
+    h('div',{class:'row'},passed?h('button',{class:'btn pri',type:'button',onclick:()=>goto(NEXT[key])},key==='boss'?'前往小測驗':'下一關 →'):
+      h('button',{class:'btn pri',type:'button',onclick:()=>startLevel(key,key==='boss'?'main':(L.set==='main'?'backup':'main'))},'再挑戰一次！')));
+  S.q=null;renderDemo();
+}
+function endAssess(){const L=S.level;const c=L.results.filter(r=>r.correct).length;S.scores[L.key]=c;
+  log('level_complete',{assessment:true,correct:c});
+  const next=NEXT[L.key];const isPre=L.key==='pre';
+  const msg=c===3?'全部答對，太強了！':c===2?'答對 2 題，很不錯！':c===1?'答對 1 題，還有進步空間！':'這次比較難，沒關係！';
+  const review=isPre?h('p',{class:'lead'},'答案先保密，等破案之後再揭曉。真正的案件要開始了！'):
+    h('div',{class:'opts'},...L.results.map((r,k)=>h('div',{class:'opt',style:'cursor:default;flex-direction:column;gap:2px;border-color:var(--'+(r.correct?'ok':'bad')+')'},
+      h('div',{class:'tip'},`第 ${k+1} 題 · ${r.ask}`),
+      h('div',{},h('b',{style:'color:var(--'+(r.correct?'ok':'bad')+')'},r.correct?'✓ 答對 ':'✗ 你的答案 '),h('span',{style:'font-family:var(--f-card)'},r.answer)),
+      r.correct?'':h('div',{},h('b',{},'正確答案 '),h('span',{style:'font-family:var(--f-card)'},r.right)))));
+  app.replaceChildren(scene(L.key==='transfer'?'transfer':'quiz',true),h('div',{class:'lvl-h'},h('h2',{},ASSESS[L.key].title+' · 結果'),h('span',{class:'tag'},`答對 ${c} / 3`)),
+    npc('leo',NPCN.leo,h('div',{class:'say'},msg)),review,
+    h('button',{class:'btn pri big',type:'button',onclick:()=>{if(L.key==='transfer'){S.finished=true;log('session_complete',{summary:summary()});goto('summary');}else goto(next);}},L.key==='transfer'?'看破案成績 →':'繼續 →'));
+  S.q=null;renderDemo();}
+
+/* ============ SUMMARY ============ */
+function summary(){
+  const sc={};RULES.forEach(r=>sc[r]=S.sc[r].count);
+  const guesses=S.events.filter(e=>e.event==='self_check'&&e.kind==='error_guess');
+  return {pre:S.scores.pre??null,post:S.scores.post??null,transfer:S.scores.transfer??null,badges:S.badges,scaffolds:sc,
+    hints:S.events.filter(e=>e.event==='hint_used'&&e.tier).length,self_check_accuracy:guesses.length?guesses.filter(g=>g.match).length/guesses.length:null,final_difficulty:DIFF[S.diff]};
+}
+function renderSummary(){
+  const s=summary();const names={gold:'金',silver:'銀',bronze:'銅'};
+  const grow=s.post!=null&&s.pre!=null?s.post-s.pre:0;
+  app.replaceChildren(scene('boss'),h('div',{class:'lvl-h'},h('h2',{},'破案成功！謝謝你，'+S.player+' 偵探！'),h('span',{class:'tag'},'CASE CLOSED')),
+    h('div',{class:'row',style:'gap:14px'},...['L1','L2','L3','boss'].map(k=>h('div',{style:'display:flex;flex-direction:column;align-items:center;gap:6px'},
+      h('div',{class:'badge '+(S.badges[k]||'none')},S.badges[k]?(k==='boss'?'金牌證人':names[S.badges[k]]+'徽章'):'—'),h('span',{class:'tip'},META[k].title.split(' · ')[0])))),
+    h('div',{class:'stats'},
+      h('div',{class:'stat'},h('div',{class:'k'},'暖身小測驗'),h('div',{class:'v'},(s.pre??'—')+' / 3')),
+      h('div',{class:'stat'},h('div',{class:'k'},'破案後小測驗'),h('div',{class:'v'},(s.post??'—')+' / 3')),
+      h('div',{class:'stat'},h('div',{class:'k'},'新案件'),h('div',{class:'v'},(s.transfer??'—')+' / 3')),
+      h('div',{class:'stat'},h('div',{class:'k'},'收集線索'),h('div',{class:'v'},S.evidence+' / 12'))),
+    npc('leo',NPCN.leo,h('div',{class:'say'},grow>0?`破案後小測驗比暖身時多答對 ${grow} 題，你真的變強了！`:'謝謝你完成整份證詞，你是最棒的目擊證人！')),
+    h('div',{class:'row'},h('button',{class:'btn pri',type:'button',onclick:()=>{S.player='';intro();}},'換下一位偵探')));
+  renderDemo();
+}
+
+/* ============ TIMERS (idle → R2 / R5) ============ */
+setInterval(()=>{const q=S.q,L=S.level;if(!q||!L||L.assess||q.done||S.modal||document.hidden)return;
+  q.idle++;q.sinceSubmit++;q.active++;
+  const T2=S.fast?10:60,T5=S.fast?20:120;
+  if(q.sinceSubmit===T2){q.flags.add('R2');log('stall',{seconds:T2});maybeTrigger(['R2'],{reason:`停在同一題 ${T2} 秒沒有送出`});}
+  if(q.idle===T5){q.flags.add('R5');maybeTrigger(['R5'],{reason:`${T5} 秒沒有任何操作`});}
+  if(S.demo&&q.active%2===0)renderDemoTimers();
+},1000);
+
+/* ============ TEACHER / DEMO PANEL ============ */
+let playsUnsub=null;
+$('#demoBtn').addEventListener('click',()=>{S.demo=!S.demo;$('#shell').classList.toggle('demo',S.demo);$('#demoBtn').classList.toggle('pri',S.demo);
+  if(S.demo&&DB&&!playsUnsub){try{playsUnsub=DB.collection('plays').orderBy('startedAt','desc').limit(300).onSnapshot(snap=>{S.allPlays=snap.docs.map(d=>Object.assign({id:d.id},d.data()));renderDemo();},err=>{S.allPlays={error:err.code};renderDemo();});}catch(e){S.allPlays={error:'subscribe_failed'};}}
+  renderDemo();});
+function renderDemoTimers(){const el=$('#dm-timer');if(el&&S.q)el.textContent=`本題 ${S.q.sinceSubmit} 秒未送出 · 閒置 ${S.q.idle} 秒`;}
+function renderDemo(){
+  if(!S.demo)return;const p=$('#demo');const q=S.q,L=S.level;
+  const kv=h('dl',{class:'kv'},
+    h('dt',{},'玩家'),h('dd',{},S.player||'—'),
+    h('dt',{},'階段'),h('dd',{},(STAGES.find(s=>s[0]===S.stage)||[0,{intro:'開始畫面',summary:'結算'}[S.stage]||S.stage])[1]),
+    h('dt',{},'題目'),h('dd',{},q?q.def.id+(q.practice?'（補充練習）':''):'—'),
+    h('dt',{},'DDA 難度'),h('dd',{},L&&L.assess?'標準（測驗固定）':DIFF[S.diff]),
+    h('dt',{},'本關提示'),h('dd',{},L&&!L.assess?L.hints+' / 3':'—'),
+    h('dt',{},'目前策略'),h('dd',{},(STRATS.find(s=>s.id===S.strategy)||{t:'—'}).t),
+    h('dt',{},'覆核模式'),h('dd',{},L&&L.r4?'開啟（R4）':'—'),
+    h('dt',{},'計時'),h('dd',{id:'dm-timer'},q?`本題 ${q.sinceSubmit} 秒未送出 · 閒置 ${q.idle} 秒`:'—'));
+  const stTxt=s=>s>=4?'已淡出':'第 '+s+' 階段';
+  const tbl=h('table',{class:'mini'},h('thead',{},h('tr',{},h('th',{},'規則'),h('th',{},'鷹架'),h('th',{},'階段'),h('th',{},'觸發'))),
+    h('tbody',{},...RULES.map(r=>h('tr',{},h('td',{},r),h('td',{},RNAME[r]),h('td',{},h('span',{class:'st'+(S.sc[r].stage>=4?' s4':'')},stTxt(S.sc[r].stage))),h('td',{},String(S.sc[r].count))))));
+  const evs=S.events.slice(-40).reverse().map(e=>{const extra=e.rule?` ${e.rule} ${e.scaffold||''} ${e.reason||e.response||''}`:e.code?` ${e.code} ${e.card||e.why||''}`:e.event==='answer_submitted'?` ${e.correct?'✓':'✗'} ${e.answer||e.task||''}`:e.event==='dda_change'?` ${e.from}→${e.to}`:e.event==='hint_used'?` ${e.tool||'第 '+e.tier+' 層'}`:'';
+    return h('div',{},h('span',{},Math.round(e.t/1000)+'s '),h('span',{class:e.event.startsWith('scaffold')?'ev sc':'ev'},e.event),extra);});
+  const jumps=h('div',{class:'row'},...STAGES.map(([k,t])=>h('button',{class:'btn sm',type:'button',onclick:()=>{if(!S.player){toast('先在開始畫面輸入暱稱');return;}goto(k);}},t)));
+  const fastBtn=h('button',{class:'btn sm'+(S.fast?' pri':''),type:'button',onclick:()=>{S.fast=!S.fast;renderDemo();}},S.fast?'計時加速中（10 秒／20 秒）':'加速計時（展示用）');
+  // research data
+  let dbLine,plays=[];
+  if(!DB)dbLine='未連上共享資料庫：紀錄只在這個瀏覽器，可下載本次 CSV。';
+  else if(S.allPlays&&S.allPlays.error)dbLine='讀取共享紀錄失敗（'+S.allPlays.error+'）';
+  else{plays=S.allPlays||[];dbLine=S.allPlays?`共享資料庫：${plays.length} 筆遊玩紀錄，${plays.filter(p=>p.finished).length} 筆完成`:'讀取共享紀錄中…';}
+  const dlAll=h('button',{class:'btn sm pri',type:'button',disabled:!DB||!plays.length,onclick:()=>downloadCSV(plays,'all')},'下載全部紀錄 CSV');
+  const dlMe=h('button',{class:'btn sm',type:'button',disabled:!S.events.length,onclick:()=>downloadCSV([{id:S.playId,player:S.player,startedAt:S.startIso,events:S.events}],'this')},'下載本次 CSV');
+  p.replaceChildren(
+    h('section',{},h('h4',{},'TEACHER VIEW · 展示模式'),h('div',{class:'tip'},'即時顯示系統看到的資料、觸發的規則與 DDA。玩家畫面不會出現這些資訊。')),
+    h('section',{},h('h4',{},'NOW'),kv),
+    h('section',{},h('h4',{},'SCAFFOLDS · 鷹架狀態'),tbl),
+    h('section',{},h('h4',{},'CONTROLS'),fastBtn,h('div',{class:'tip'},'跳到關卡：'),jumps),
+    h('section',{},h('h4',{},'EVENT LOG · 事件紀錄（最新在上）'),h('div',{class:'log'},...evs)),
+    h('section',{},h('h4',{},'RESEARCH DATA · 研究資料'),h('div',{class:'tip'},dbLine),h('div',{class:'tip'},'本次：'+S.saveState),h('div',{class:'row'},dlAll,dlMe),DL?'':h('div',{class:'tip'},'這個檢視無法下載檔案。'))
+  );
+}
+function csvCell(v){if(v==null)return'';const s=typeof v==='string'?v:JSON.stringify(v);return /[",\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s;}
+async function downloadCSV(plays,which){
+  if(!DL){toast('這個檢視無法下載檔案');return;}
+  const cols=['play_id','player','started_at','i','t_ms','timestamp','event','stage','question','correct','attempt','code','rule','scaffold','scaffold_stage','difficulty','confidence','tier','tool','reason','response','answer','detail'];
+  const known=new Set(['i','t','ts','event','stage','q','correct','attempt','code','rule','scaffold','scaffold_stage','difficulty','confidence','tier','tool','reason','response','answer']);
+  const rows=[cols.join(',')];
+  plays.forEach(p=>(p.events||[]).forEach(e=>{const detail={};Object.keys(e).forEach(k=>{if(!known.has(k))detail[k]=e[k];});
+    rows.push([p.id,p.player,p.startedAt,e.i,e.t,e.ts,e.event,e.stage,e.q,e.correct,e.attempt,e.code,e.rule,e.scaffold,e.scaffold_stage,e.difficulty,e.confidence,e.tier,e.tool,e.reason,e.response,e.answer,Object.keys(detail).length?detail:''].map(csvCell).join(','));}));
+  const d=new Date();const stamp=d.getFullYear()+String(d.getMonth()+1).padStart(2,'0')+String(d.getDate()).padStart(2,'0');
+  try{await DL.save({filename:(which==='all'?'witness_events_all_':'witness_events_'+(S.player||'player')+'_')+stamp+'.csv',data:'﻿'+rows.join('\n')});toast('已下載');}
+  catch(e){if(e&&e.code!=='declined')toast('下載失敗（'+(e&&e.code||'unknown')+'）');}
+}
+
+/* ============ BOOT ============ */
+$('#sndBtn').addEventListener('click',()=>SND.setOn(!SND.isOn()));renderSoundBtn();
+// browsers allow sound only after the first tap or key press, so start the music on the very first one
+const firstTouch=e=>{if(e.target&&e.target.closest&&e.target.closest('#sndBtn'))return;SND.start();document.removeEventListener('pointerdown',firstTouch,true);document.removeEventListener('keydown',firstTouch,true);};
+document.addEventListener('pointerdown',firstTouch,true);document.addEventListener('keydown',firstTouch,true);
+renderTop();intro();
+</script>
+
+</body></html>
