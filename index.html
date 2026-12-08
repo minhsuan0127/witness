@@ -467,8 +467,9 @@ const SND=(()=>{
       mel :[0,0,72,0,71,72,0,0, 0,0,69,0,0,72,0,0, 0,74,0,72,0,69,0,0, 68,0,71,0,76,0,0,0]}};
   let current=null;
   function ensure(){if(ctx)return true;const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return false;
-    try{ctx=new AC();musicGain=ctx.createGain();musicGain.gain.value=0.38;musicGain.connect(ctx.destination);
-      sfxGain=ctx.createGain();sfxGain.gain.value=0.4;sfxGain.connect(ctx.destination);}catch(e){ctx=null;return false;}return true;}
+    try{ctx=new AC();const comp=ctx.createDynamicsCompressor();comp.threshold.value=-24;comp.knee.value=12;comp.ratio.value=8;comp.attack.value=0.003;comp.release.value=0.2;comp.connect(ctx.destination);
+      musicGain=ctx.createGain();musicGain.gain.value=1.0;musicGain.connect(comp);
+      sfxGain=ctx.createGain();sfxGain.gain.value=0.9;sfxGain.connect(comp);}catch(e){ctx=null;return false;}return true;}
   function tone(f,t,dur,type,dest,vol){const o=ctx.createOscillator(),g=ctx.createGain();o.type=type;o.frequency.setValueAtTime(f,t);
     g.gain.setValueAtTime(0.0001,t);g.gain.exponentialRampToValueAtTime(vol,t+0.012);g.gain.exponentialRampToValueAtTime(0.0001,t+dur);
     o.connect(g);g.connect(dest);o.start(t);o.stop(t+dur+0.03);}
@@ -479,7 +480,7 @@ const SND=(()=>{
   function schedule(){if(!ctx)return;const want=songFor();if(want!==current){current=want;step=0;nextTime=0;}if(!want)return;
     const song=SONGS[want];if(ctx.state==='suspended')ctx.resume();if(nextTime<ctx.currentTime)nextTime=ctx.currentTime+0.05;
     while(nextTime<ctx.currentTime+0.25){const b=song.bass[step%32],m=song.mel[step%32];
-      if(b)tone(N(b),nextTime,song.spb*0.85,'triangle',musicGain,0.9);
+      if(b)tone(N(b+12),nextTime,song.spb*0.85,'triangle',musicGain,0.9);
       if(m)tone(N(m),nextTime,song.spb*0.6,song.lead,musicGain,song.leadVol);
       step++;nextTime+=song.spb;}}
   function start(){if(!on||!ensure())return;if(ctx.state==='suspended')ctx.resume();if(!timer)timer=setInterval(schedule,60);}
